@@ -1,0 +1,9 @@
+/* Keep editor typography predictable without loading the site layout. */
+body {
+	font-family: system-ui, sans-serif;
+	line-height: 1.65;
+}
+
+pre {
+	overflow-x: auto;
+}

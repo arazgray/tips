@@ -1,238 +1,91 @@
 /*
-Theme Name: CSSTips v1.0
-Theme URI: http://arazgholami.com/themes/csstips
-Author: Araz Gholami
-Author URI: http://arazgholami.com/
-Description: CSSTips theme for CSSTips website
-Version: 1.4
+Theme Name: Tips
+Theme URI: https://github.com/arazgray/tips
+Author: Araz Gray
+Author URI: https://arazgray.com/
+Author Email: contact@arazgray.com
+Description: A gray and teal theme for short tips, with a search-led masthead and compact post labels.
+Version: 2.0.0
+Requires at least: 7.2
+Tested up to: 7.2
+Requires PHP: 8.2
 License: GNU General Public License v2 or later
-License URI: http://www.gnu.org/licenses/gpl-2.0.html
-Tags: light, gray, white, one-column, fluid-layout, responsive-layout, editor-style, full-width-template, rtl-language-support
-Text Domain: CSSTips
+License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+Text Domain: tips
+Domain Path: /languages
+Tags: blog, one-column, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready, rtl-language-support
 */
-/* ==========================================================================
-   Some important properties
-   ========================================================================== */
-/* Selection Custom Color */
-::selection {
-  background: #00877d;
-  color: #fff; }
 
-::-moz-selection {
-  background: #00877d;
-  color: #fff; }
+:root { --accent: #8a211a; --ink: #252525; --muted: #555; --rule: #ccc; --page: #fff; --panel: #f4f4f4; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 1rem/1.65 system-ui, sans-serif; }
+a { color: var(--accent); text-underline-offset: .16em; }
+a:hover { text-decoration-thickness: 2px; }
+h1, h2, h3 { line-height: 1.2; }
+.shell { width: min(100% - 2rem, 1160px); margin-inline: auto; }
+.brand { padding-block: 2rem; }
+.site-name { margin: 0; font-size: clamp(2.1rem, 7vw, 4rem); line-height: 1.06; }
+.site-name a, .entry-title a { color: inherit; text-decoration: none; }
+.entry-title a:hover { text-decoration: underline; }
+.tagline { margin-block: .55rem 0; }
+.custom-logo { max-width: 7.5rem; }
+.site-nav .shell, .site-nav ul, .category-nav ul { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem .85rem; }
+.site-nav ul, .category-nav ul { list-style: none; margin-block: 0; padding: 0; }
+.site-nav a, .category-nav a { display: inline-block; padding: .4rem 0; text-decoration: none; }
+.site-nav a:hover, .site-nav [aria-current="page"], .category-nav a:hover { text-decoration: underline; }
+.site-nav .sub-menu, .site-nav .children { padding-inline-start: 1rem; font-size: .9em; }
+.nav-extra { margin-inline-start: auto; }
+.layout { padding-block: 1.5rem 2.5rem; }
+.layout > *, .entry > * { min-width: 0; }
+.listing { margin-block: 0 1.3rem; }
+.entry { margin-block: 0 1.65rem; }
+.entry-title { margin-block: 0 .4rem; }
+.entry-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .8rem; font-size: .875rem; color: var(--muted); }
+.entry-content { margin-block: .85rem; }
+.entry-content p { margin-block: 0 1rem; }
+.entry-content > :last-child { margin-block-end: 0; }
+.entry-content pre { padding: .85rem; background: var(--panel); }
+.entry-content blockquote { border-inline-start: .2rem solid var(--rule); padding-inline-start: 1em; margin-inline: 0; }
+.entry-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem .8rem; margin-block-start: .85rem; font-size: .85rem; }
+.entry-tags { display: flex; flex-wrap: wrap; gap: .35rem; }
+.entry-tags a, .entry-categories a { padding: .15rem .45rem; background: var(--panel); }
+.featured { margin: 0 0 1rem; }
+.featured img { display: block; }
+.widget { margin-block: 0 1rem; padding: .85rem; background: var(--panel); }
+.widget h2 { margin-block: 0 .5rem; font-size: 1.15rem; }
+.site-footer { padding-block: 1rem; border-block-start: 1px solid var(--rule); }
+.search-form { display: flex; flex-wrap: wrap; gap: .25rem; }
+.search-field, .comment-form input:not([type="submit"], [type="checkbox"]), textarea { border: 1px solid #777; padding: .35em .55em; background: #fff; color: #222; }
+.search-submit, .submit { border: 0; padding: .42em .65em; background: var(--accent); color: #fff; cursor: pointer; }
+.pagination { padding-block: 1rem; }
+.page-numbers { padding: .25em .55em; }
+.page-numbers.current { background: var(--panel); }
 
-/* Adding Custom Fonts */
-@font-face {
-  font-family: 'Mitra';
-  src: url("fonts/mitra.eot");
-  src: url("fonts/mitra.eot") format("embedded-opentype"), url("fonts/mitra.woff") format("woff"), url("fonts/mitra.ttf") format("truetype"), url("fonts/mitra.svg#Mitra") format("svg"); }
-
-/* Base rtl properties */
-body {
-  direction: rtl;
-  text-align: right; }
-
-h1, p {
-  font-family: mitra; }
-
-/* ==========================================================================
-   CSSTips styles
-   ========================================================================== 
-*/
-body {
-  background: #e5e5e5;
-  cursor: default; }
-
-h1 span {
-  color: #00877d; }
-
-#header {
-  width: 700px;
-  text-align: center; }
-  #header p {
-    margin: 0 auto; }
-
-#subscription {
-  margin: 20px 0 0 0;
-  width: 350px; }
-
-#subscription input {
-  width: 250px;
-  border: 1px solid #ccc;
-  border-left: 0px solid #ccc;
-  font-family: mitra; }
-
-#subscription button {
-  float: left;
-  margin: -1px 0 0 0;
-  border-radius: 5px 0 0 5px;
-  border: 1px solid #ccc;
-  background: #00877d;
-  color: #fff; }
-
-#socials {
-  margin: 15px 0 0 0; }
-
-#socials button {
-  margin: 0 5px 0 0;
-  float: left;
-  background: #eeeeee; }
-
-#sc-fb:hover, #sc-tw:hover, #sc-plus:hover {
-  color: white; }
-
-#sc-fb:hover {
-  background: #46629b; }
-
-#sc-tw:hover {
-  background: #34a0c7; }
-
-#sc-plus:hover {
-  background: #da4836; }
-
-#searchbox {
-  margin: 30px auto -10px auto;
-  width: 500px;
-  text-align: left; }
-
-#searchbox input {
-  width: 400px;
-  border: 1px solid #ccc;
-  border-left: 0px solid #ccc;
-  font-family: mitra; }
-
-#searchbox button {
-  float: left;
-  margin: -1px 0 0 0;
-  padding-bottom: 11px;
-  border-radius: 5px 0 0 5px;
-  border: 1px solid #ccc; }
-
-/* Contents */
-#content {
-  min-height: 275px; }
-
-article {
-  margin: 50px auto; }
-  article #title {
-    text-align: center;
-    float: right; }
-    article #title h2 {
-      background: white;
-      padding: 20px;
-      font-size: 3em;
-      width: 80px;
-      text-align: center;
-      border-radius: 50px;
-      margin: 0 auto 0 auto; }
-    article #title #share a {
-      margin: 10px 0;
-      background: #eeeeee; }
-    article #title #sc-fb:hover {
-      background: #46629b; }
-    article #title #sc-tw:hover {
-      background: #34a0c7; }
-    article #title #sc-plus:hover {
-      background: #da4836; }
-  article #context {
-    position: relative;
-    float: left; }
-    article #context p {
-      font: normal 1.4em mitra; }
-    article #context ul {
-      position: relative;
-      float: left;
-      list-style-type: none;
-      margin: 5px 0 0 15px;
-      opacity: 0.3;
-      transition: opacity 0.4s; }
-      article #context ul .fa {
-        padding: 8px 10px 8px 8px;
-        font-size: 1.2em; }
-      article #context ul li {
-        position: relative;
-        float: left;
-        background: #fff;
-        border-radius: 5px;
-        margin: 0 4px 4px 0; }
-      article #context ul li span a {
-        margin: 0 5px 0 5px;
-        font: normal 0.8em tahoma; }
-    article #context ul:hover, article #context ul:focus {
-      opacity: 1.0; }
-
-#no-post {
-  text-align: center;
-  margin: 50px auto; }
-  #no-post h2 {
-    font-family: mitra; }
-    #no-post h2 span {
-      font: normal 0.7em mitra; }
-
-#footer {
-  background: #000;
-  color: #fff;
-  font: normal 1.2em mitra;
-  padding: 20px 0; }
-  #footer a {
-    color: #58c3bb; }
-  #footer a:hover {
-    color: #00877d; }
-  #footer div div {
-    margin: 10px auto; }
-  #footer div div div h3 {
-    margin: -16px 0 -10px 0; }
-
-input[type=text]:hover,
-input[type=text]:focus,
-input[type=text]:active {
-  box-shadow: none;
-  border: 1px solid #ccc;
-  border-left: 0px solid #ccc; }
-
-button:hover,
-button:focus,
-button:active {
-  shape-outside: none;
-  box-shadow: none;
-  border: 1px solid #ccc; }
-
-.btn:focus,
-.btn:active {
-  outline: none; }
-
-a {
-  color: #00877d;
-  text-decoration: none;
-  cursor: pointer; }
-
-a:hover, a:focus {
-  color: #58c3bb;
-  text-decoration: none; }
-
-/* Responsive Properties */
-@media only screen and (max-width: 992px) {
-  #title {
-    float: none;
-    width: 100%; } }
-@media only screen and (max-width: 760px) {
-  #header {
-    width: 100%; }
-
-  #searchbox {
-    width: 90%; }
-
-  #searchbox input {
-    width: 70%; }
-
-  #subscription {
-    margin: 20px auto 0 auto;
-    width: 60%;
-    text-align: center; }
-
-  #subscription input {
-    width: 80%; }
-
-  #socials {
-    display: none; } }
+/* A gray canvas, green links, and a narrow title gutter */
+:root { --page: #e0e0e0; --panel: #f1f1f1; --accent: #00695f; }
+.site-nav { border-block-end: 1px solid #c4c4c4; background: #d8d8d8; }
+.site-nav .nav-home { font-weight: 700; }
+.brand { text-align: center; padding-block: clamp(2.8rem, 8vw, 6rem) 2.9rem; }
+.masthead { background: #ebebeb; }
+.site-name { color: #00695f; font-weight: 500; letter-spacing: -.035em; }
+.tagline { max-width: 43rem; margin: .7rem auto 1.3rem; }
+.header-search .search-form { justify-content: center; }
+.layout { width: min(100% - 2rem, 1080px); }
+.entry {
+	display: grid;
+	grid-template-columns: minmax(9rem, 1fr) minmax(0, 4fr);
+	gap: 0 1.8rem;
+	padding: 1rem 0 1.7rem;
+	border-block-end: 1px solid #c5c5c5;
+}
+.entry-header { grid-column: 1; grid-row: 1 / span 3; text-align: start; }
+.entry-content, .entry-links, .featured { grid-column: 2; }
+.entry-title { font-size: 1.2rem; font-weight: 600; }
+.entry-meta { display: block; margin-block: .7rem; }
+.entry-meta time { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
+.date-day { display: grid; place-items: center; width: 2.3rem; aspect-ratio: 1; border-radius: 50%; color: #246055; background: #fff; }
+.entry-tags a { border-radius: 3px; }
+.comments { padding-block: 1rem; }
+@media (max-width: 650px) {
+	.entry { display: block; }
+	.entry-title { font-size: 1.4rem; }
+}
