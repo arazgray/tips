@@ -1,44 +1,32 @@
 <?php get_header(); ?>
-<div class="shell layout">
-
-	<main id="main" tabindex="-1">
-		<?php if ( is_archive() ) : ?>
-			<header class="listing">
-				<?php the_archive_title( '<h1>', '</h1>' ); ?>
-				<?php the_archive_description(); ?>
-			</header>
-		<?php elseif ( is_search() ) : ?>
-			<h1 class="listing">
-				<?php
-				/* translators: %s: The visitor's search term. */
-				printf( esc_html__( 'Search results for: %s', 'tips' ), '<bdi>' . esc_html( get_search_query( false ) ) . '</bdi>' );
-				?>
-			</h1>
-		<?php elseif ( is_home() && ! is_front_page() ) : ?>
-			<h1 class="listing"><?php single_post_title(); ?></h1>
-		<?php endif; ?>
-
-		<?php if ( have_posts() ) : ?>
-			<div class="entries">
-				<?php while ( have_posts() ) : ?>
-					<?php the_post(); ?>
-					<?php get_template_part( 'entry' ); ?>
-					<?php if ( is_singular() && ( comments_open() || get_comments_number() ) ) : ?>
-						<?php comments_template(); ?>
-					<?php endif; ?>
-				<?php endwhile; ?>
-			</div>
-			<?php the_posts_pagination(); ?>
-		<?php else : ?>
-			<div class="empty">
-				<?php if ( is_404() ) : ?>
-					<h1><?php esc_html_e( 'Page not found', 'tips' ); ?></h1>
-				<?php endif; ?>
-				<p><?php esc_html_e( 'Nothing found. Try searching for something else.', 'tips' ); ?></p>
-				<?php get_search_form(); ?>
-			</div>
-		<?php endif; ?>
-	</main>
-
-</div>
+    <div class="container" id="content">
+    <?php if ( have_posts() ) : ?>
+      <?php while ( have_posts() ) : the_post(); ?>
+        <article <?php post_class( 'row' ); ?> id="post-<?php the_ID(); ?>">
+            <div id="title" class="col-md-2">
+                <a href="<?php the_permalink() ?>" class="post-titles"><h2><?php the_title(); ?></h2></a>
+                <span id="share" class="btn-group">
+                  <a href="<?php echo esc_url( 'https://www.facebook.com/sharer/sharer.php?u=' . rawurlencode( get_permalink() ) ); ?>" aria-label="<?php esc_attr_e( 'Facebook', 'tips' ); ?>"  id="sc-fb" class="btn"><i class="fa fa-facebook"></i></a>
+                  <a href="<?php echo esc_url( 'https://twitter.com/intent/tweet?url=' . rawurlencode( get_permalink() ) ); ?>" aria-label="<?php esc_attr_e( 'X', 'tips' ); ?>"  id="sc-tw" type="button" class="btn"><i class="fa fa-twitter"></i></a>
+                  <a href="<?php echo esc_url( 'mailto:?body=' . rawurlencode( get_permalink() ) ); ?>" aria-label="<?php esc_attr_e( 'Email', 'tips' ); ?>"  id="sc-plus" type="button" class="btn"><i class="fa fa-google-plus"></i></a>
+               </span>
+            </div>
+            <div id="context" class="col-md-10 entry">
+                <?php the_content('<span class="more-link-container">(' . esc_html__( 'Continue reading', 'tips' ) . ')</span>'); ?>
+                <!-- Tags -->
+                <ul id="tags">
+                <?php the_tags('<li class="fa fa-slack"><span>','</span></li><li class="fa fa-slack"><span>','</span></li>'); ?>
+            </div>
+        </article>
+      <?php endwhile; ?>
+        <span id="content-navlinks">
+         <?php posts_nav_link(' ', __( 'Newer posts', 'tips' ), ' '); ?><br>
+         <?php posts_nav_link(' ', ' ', __( 'Older posts', 'tips' )); ?>
+        </span>
+      <?php else : ?>
+           <span id="no-post">
+              <h2><?php esc_html_e( '404 — Page not found.', 'tips' ); ?><br><span><?php esc_html_e( 'The page may be gone or the link may be wrong.', 'tips' ); ?></span></h2><br>
+           </span>
+       <?php endif; ?>
+    </div> <!-- /container -->
 <?php get_footer(); ?>

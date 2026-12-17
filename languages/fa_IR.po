@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-16T21:37:19+00:00\n"
-"Project-Id-Version: Tips 2.0.0\n"
+"POT-Creation-Date: 2026-12-17T04:25:08+00:00\n"
+"Project-Id-Version: Tips 2.0.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/tips\n"
 "X-Domain: tips\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -26,7 +26,7 @@ msgstr ""
 
 #. Description of the theme
 #: style.css:7
-msgid "A gray and teal theme for short tips, with a search-led masthead and compact post labels."
+msgid "The original Tips classic WordPress theme."
 msgstr ""
 
 #. Author of the theme
@@ -39,50 +39,75 @@ msgstr ""
 msgid "https://arazgray.com/"
 msgstr ""
 
-#: comments.php:12
-#: comments.php:14
-msgid "Comments"
-msgstr "دیدگاه‌ها"
+#: 404.php:4
+#: index.php:28
+#: search.php:24
+#: single.php:30
+msgid "404 — Page not found."
+msgstr "خطای 404 - چیزی پیدا نشد."
 
-#: entry.php:11
-msgid "Untitled"
-msgstr "بدون عنوان"
+#: 404.php:4
+#: index.php:28
+#: search.php:24
+#: single.php:30
+msgid "The page may be gone or the link may be wrong."
+msgstr "اونطوری نگا نکن بابا، یا پاک شده یا لینکی که باهاش اومدی مورد داره."
 
-#: entry.php:35
-msgid "Continue reading"
-msgstr "ادامهٔ مطلب"
+#: comments.php:15
+msgid "Your comment"
+msgstr "دیدگاه شما"
 
-#: footer.php:5
-msgid "RSS feed"
-msgstr "خوراک RSS"
-
-#: functions.php:24
-#: header.php:12
-msgid "Primary navigation"
-msgstr "فهرست اصلی"
-
-#: functions.php:72
+#: functions.php:67
 msgid "Footer"
 msgstr "پابرگ"
 
-#: header.php:10
-msgid "Skip to content"
-msgstr "رفتن به محتوا"
+#: header.php:15
+#: header.php:16
+msgid "Email newsletter"
+msgstr "خبرنامه ایمیلی"
 
-#: header.php:14
-msgid "Home"
-msgstr "خانه"
+#: header.php:37
+msgid "User interfaces"
+msgstr "رابط کاربری"
 
-#. translators: %s: The visitor's search term.
-#: index.php:14
-#, php-format
-msgid "Search results for: %s"
-msgstr "نتایج جست‌وجوی: %s"
+#: header.php:40
+#: header.php:41
+msgid "Search"
+msgstr "جستجو"
 
-#: index.php:35
-msgid "Page not found"
-msgstr "صفحه پیدا نشد"
+#: header.php:41
+msgid "Search for a keyword"
+msgstr "کلیدواژه مورد نظر را جستجو کنید"
 
-#: index.php:37
-msgid "Nothing found. Try searching for something else."
-msgstr "چیزی پیدا نشد. عبارت دیگری را جست‌وجو کنید."
+#: index.php:9
+#: search.php:9
+#: single.php:9
+msgid "Facebook"
+msgstr "فیسبوک"
+
+#: index.php:10
+#: search.php:10
+#: single.php:10
+msgid "X"
+msgstr "ایکس"
+
+#: index.php:11
+#: search.php:11
+#: single.php:11
+msgid "Email"
+msgstr "ایمیل"
+
+#: index.php:15
+#: search.php:15
+msgid "Continue reading"
+msgstr "ادامه مطلب"
+
+#: index.php:23
+#: single.php:25
+msgid "Newer posts"
+msgstr "نوشته‌های جدیدتر"
+
+#: index.php:24
+#: single.php:26
+msgid "Older posts"
+msgstr "نوشته‌های قدیمی‌تر"

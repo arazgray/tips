@@ -1,10 +1,22 @@
-<footer class="site-footer">
-	<div class="shell">
-		<?php dynamic_sidebar( 'footer' ); ?>
-		<p><a href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php bloginfo( 'name' ); ?></a>
-			<span aria-hidden="true"> · </span><a href="<?php echo esc_url( get_feed_link() ); ?>"><?php esc_html_e( 'RSS feed', 'tips' ); ?></a></p>
-	</div>
-</footer>
-<?php wp_footer(); ?>
+    <footer id="footer">
+      <div class="container">
+
+          <div class="row widget-area">
+            <?php if ( ! dynamic_sidebar( 'footer' ) ) : ?>
+            <?php endif; // end sidebar widget area ?>
+                 کپی‌رایت &copy; <?php echo Date('Y'); ?> - تمامی حقوق محفوظ است.<br>
+                طراحی: <a href="https://arazgray.com/">آراز غلامی</a>
+            </div>
+          </div>
+      </div>
+    </footer>
+
+
+
+
+
+
+
+    <?php wp_footer(); ?>
 </body>
 </html>

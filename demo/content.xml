@@ -17,14 +17,14 @@
  7. WordPress will then import each of the posts, pages, comments, categories, etc.
     contained in this file into your site.
 -->
-<!-- generator="WordPress/7.2" created="2026-12-16 21:37" -->
+<!-- generator="WordPress/7.2" created="2026-12-16 22:31" -->
 <rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/">
   <channel>
 <title>CSS Tips</title>
 <link>https://example.test</link>
 <description>Small fixes for the front end.</description>
-<pubDate>Wed, 16 Dec 2026 21:37:24 +0000</pubDate>
-<language>en-US</language>
+<pubDate>Wed, 16 Dec 2026 22:31:52 +0000</pubDate>
+<language>fa-IR</language>
 <wp:wxr_version>1.2</wp:wxr_version>
 <wp:base_site_url>https://example.test</wp:base_site_url>
 <wp:base_blog_url>https://example.test</wp:base_blog_url>
@@ -32,61 +32,47 @@
   <wp:author_id>1</wp:author_id>
   <wp:author_login>theme-studio</wp:author_login>
   <wp:author_email>admin@example.test</wp:author_email>
-  <wp:author_display_name><![CDATA[Araz Gray]]></wp:author_display_name>
+  <wp:author_display_name><![CDATA[آراز گری]]></wp:author_display_name>
   <wp:author_first_name><![CDATA[]]></wp:author_first_name>
   <wp:author_last_name><![CDATA[]]></wp:author_last_name>
 </wp:author>
-<wp:category>
-  <wp:term_id>2</wp:term_id>
-  <wp:category_nicename>field-notes</wp:category_nicename>
-  <wp:category_parent/>
-  <wp:cat_name><![CDATA[Field notes]]></wp:cat_name>
-</wp:category>
 <wp:category>
   <wp:term_id>1</wp:term_id>
   <wp:category_nicename>uncategorized</wp:category_nicename>
   <wp:category_parent/>
   <wp:cat_name><![CDATA[Uncategorized]]></wp:cat_name>
 </wp:category>
-<wp:tag>
-  <wp:term_id>3</wp:term_id>
-  <wp:tag_slug>fieldwork</wp:tag_slug>
-  <wp:tag_name><![CDATA[Fieldwork]]></wp:tag_name>
-</wp:tag>
+<wp:category>
+  <wp:term_id>2</wp:term_id>
+  <wp:category_nicename>field-notes</wp:category_nicename>
+  <wp:category_parent/>
+  <wp:cat_name><![CDATA[یادداشت‌ها]]></wp:cat_name>
+</wp:category>
 <wp:tag>
   <wp:term_id>4</wp:term_id>
   <wp:tag_slug>notebook</wp:tag_slug>
-  <wp:tag_name><![CDATA[Notebook]]></wp:tag_name>
+  <wp:tag_name><![CDATA[دفترچه]]></wp:tag_name>
+</wp:tag>
+<wp:tag>
+  <wp:term_id>3</wp:term_id>
+  <wp:tag_slug>fieldwork</wp:tag_slug>
+  <wp:tag_name><![CDATA[مشاهده‌ها]]></wp:tag_name>
 </wp:tag>
 <wp:term>
-  <wp:term_id>10</wp:term_id>
+  <wp:term_id>34</wp:term_id>
   <wp:term_taxonomy>nav_menu</wp:term_taxonomy>
   <wp:term_slug>theme-studio</wp:term_slug>
   <wp:term_name><![CDATA[Theme Studio]]></wp:term_name>
 </wp:term>
 <wp:term>
-  <wp:term_id>2</wp:term_id>
-  <wp:term_taxonomy>category</wp:term_taxonomy>
-  <wp:term_slug>field-notes</wp:term_slug>
+  <wp:term_id>21</wp:term_id>
+  <wp:term_taxonomy>wp_theme</wp:term_taxonomy>
+  <wp:term_slug>classicweb</wp:term_slug>
   <wp:term_parent/>
-  <wp:term_name><![CDATA[Field notes]]></wp:term_name>
+  <wp:term_name><![CDATA[classicweb]]></wp:term_name>
 </wp:term>
 <wp:term>
-  <wp:term_id>3</wp:term_id>
-  <wp:term_taxonomy>post_tag</wp:term_taxonomy>
-  <wp:term_slug>fieldwork</wp:term_slug>
-  <wp:term_parent/>
-  <wp:term_name><![CDATA[Fieldwork]]></wp:term_name>
-</wp:term>
-<wp:term>
-  <wp:term_id>4</wp:term_id>
-  <wp:term_taxonomy>post_tag</wp:term_taxonomy>
-  <wp:term_slug>notebook</wp:term_slug>
-  <wp:term_parent/>
-  <wp:term_name><![CDATA[Notebook]]></wp:term_name>
-</wp:term>
-<wp:term>
-  <wp:term_id>10</wp:term_id>
+  <wp:term_id>34</wp:term_id>
   <wp:term_taxonomy>nav_menu</wp:term_taxonomy>
   <wp:term_slug>theme-studio</wp:term_slug>
   <wp:term_name><![CDATA[Theme Studio]]></wp:term_name>
@@ -98,6 +84,27 @@
   <wp:term_parent/>
   <wp:term_name><![CDATA[Uncategorized]]></wp:term_name>
 </wp:term>
+<wp:term>
+  <wp:term_id>4</wp:term_id>
+  <wp:term_taxonomy>post_tag</wp:term_taxonomy>
+  <wp:term_slug>notebook</wp:term_slug>
+  <wp:term_parent/>
+  <wp:term_name><![CDATA[دفترچه]]></wp:term_name>
+</wp:term>
+<wp:term>
+  <wp:term_id>3</wp:term_id>
+  <wp:term_taxonomy>post_tag</wp:term_taxonomy>
+  <wp:term_slug>fieldwork</wp:term_slug>
+  <wp:term_parent/>
+  <wp:term_name><![CDATA[مشاهده‌ها]]></wp:term_name>
+</wp:term>
+<wp:term>
+  <wp:term_id>2</wp:term_id>
+  <wp:term_taxonomy>category</wp:term_taxonomy>
+  <wp:term_slug>field-notes</wp:term_slug>
+  <wp:term_parent/>
+  <wp:term_name><![CDATA[یادداشت‌ها]]></wp:term_name>
+</wp:term>
 <generator>https://wordpress.org/?v=7.2</generator>
 
 <image>
@@ -108,15 +115,15 @@
 	<height>32</height>
 </image>
 <item>
-  <title><![CDATA[Keep a grid from overflowing]]></title>
+  <title><![CDATA[۱]]></title>
   <link>https://example.test/first-note/</link>
   <pubDate>Sat, 21 Nov 2026 10:00:00 +0000</pubDate>
   <dc:creator>theme-studio</dc:creator>
   <guid isPermaLink="false">https://example.test/first-note/</guid>
   <description/>
-  <content:encoded><![CDATA[<!-- wp:paragraph --><p dir="auto">A long line of code can push a grid column wider than its container. Let the track shrink below its content size with minmax(0, 1fr).</p><!-- /wp:paragraph --><!-- wp:code --><pre class="wp-block-code"><code>.grid { grid-template-columns: minmax(0, 1fr) 12rem; }</code></pre><!-- /wp:code -->]]></content:encoded>
+  <content:encoded><![CDATA[<!-- wp:paragraph --><p dir="auto">یک خط طولانی کد می‌تواند ستون را از ظرفش پهن‌تر کند. با minmax(0, 1fr) اجازه بدهید ستون از محتوایش کوچک‌تر شود.</p><!-- /wp:paragraph --><!-- wp:code --><pre class="wp-block-code"><code>.grid { grid-template-columns: minmax(0, 1fr) 12rem; }</code></pre><!-- /wp:code -->]]></content:encoded>
   <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-  <wp:post_id>52</wp:post_id>
+  <wp:post_id>278</wp:post_id>
   <wp:post_date>2026-11-21 10:00:00</wp:post_date>
   <wp:post_date_gmt>2026-11-21 10:00:00</wp:post_date_gmt>
   <wp:post_modified>2026-11-21 10:00:00</wp:post_modified>
@@ -130,9 +137,9 @@
   <wp:post_type>post</wp:post_type>
   <wp:post_password/>
   <wp:is_sticky>0</wp:is_sticky>
-  <category domain="category" nicename="field-notes"><![CDATA[Field notes]]></category>
-  <category domain="post_tag" nicename="fieldwork"><![CDATA[Fieldwork]]></category>
-  <category domain="post_tag" nicename="notebook"><![CDATA[Notebook]]></category>
+  <category domain="post_tag" nicename="notebook"><![CDATA[دفترچه]]></category>
+  <category domain="post_tag" nicename="fieldwork"><![CDATA[مشاهده‌ها]]></category>
+  <category domain="category" nicename="field-notes"><![CDATA[یادداشت‌ها]]></category>
   <wp:postmeta>
     <wp:meta_key>_pingme</wp:meta_key>
     <wp:meta_value><![CDATA[1]]></wp:meta_value>
@@ -142,14 +149,14 @@
     <wp:meta_value><![CDATA[1]]></wp:meta_value>
   </wp:postmeta>
   <wp:comment>
-    <wp:comment_id>7</wp:comment_id>
-    <wp:comment_author><![CDATA[Sara]]></wp:comment_author>
+    <wp:comment_id>30</wp:comment_id>
+    <wp:comment_author><![CDATA[سارا]]></wp:comment_author>
     <wp:comment_author_email>sara@example.test</wp:comment_author_email>
     <wp:comment_author_url/>
     <wp:comment_author_IP/>
-    <wp:comment_date>2026-12-16 21:37:23</wp:comment_date>
-    <wp:comment_date_gmt>2026-12-16 21:37:23</wp:comment_date_gmt>
-    <wp:comment_content><![CDATA[I read this twice. Thanks for putting it here.]]></wp:comment_content>
+    <wp:comment_date>2026-12-16 22:31:51</wp:comment_date>
+    <wp:comment_date_gmt>2026-12-16 22:31:51</wp:comment_date_gmt>
+    <wp:comment_content><![CDATA[این نوشته را دوبار خواندم. ممنون که آن را اینجا گذاشتی.]]></wp:comment_content>
     <wp:comment_approved>1</wp:comment_approved>
     <wp:comment_type>comment</wp:comment_type>
     <wp:comment_parent>0</wp:comment_parent>
@@ -157,15 +164,15 @@
   </wp:comment>
 </item>
 <item>
-  <title><![CDATA[Make focus easy to see]]></title>
+  <title><![CDATA[۲]]></title>
   <link>https://example.test/second-note/</link>
   <pubDate>Tue, 17 Nov 2026 10:00:00 +0000</pubDate>
   <dc:creator>theme-studio</dc:creator>
   <guid isPermaLink="false">https://example.test/second-note/</guid>
   <description/>
-  <content:encoded><![CDATA[<!-- wp:paragraph --><p dir="auto">Give keyboard users an outline with a little room around it. Check the result on dark surfaces too.</p><!-- /wp:paragraph -->]]></content:encoded>
+  <content:encoded><![CDATA[<!-- wp:paragraph --><p dir="auto">برای کاربران صفحه‌کلید دور عنصر یک خط بکشید و کمی فاصله بگذارید. نتیجه را روی پس‌زمینهٔ تیره هم بررسی کنید.</p><!-- /wp:paragraph -->]]></content:encoded>
   <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-  <wp:post_id>53</wp:post_id>
+  <wp:post_id>279</wp:post_id>
   <wp:post_date>2026-11-17 10:00:00</wp:post_date>
   <wp:post_date_gmt>2026-11-17 10:00:00</wp:post_date_gmt>
   <wp:post_modified>2026-11-17 10:00:00</wp:post_modified>
@@ -179,9 +186,9 @@
   <wp:post_type>post</wp:post_type>
   <wp:post_password/>
   <wp:is_sticky>0</wp:is_sticky>
-  <category domain="category" nicename="field-notes"><![CDATA[Field notes]]></category>
-  <category domain="post_tag" nicename="fieldwork"><![CDATA[Fieldwork]]></category>
-  <category domain="post_tag" nicename="notebook"><![CDATA[Notebook]]></category>
+  <category domain="post_tag" nicename="notebook"><![CDATA[دفترچه]]></category>
+  <category domain="post_tag" nicename="fieldwork"><![CDATA[مشاهده‌ها]]></category>
+  <category domain="category" nicename="field-notes"><![CDATA[یادداشت‌ها]]></category>
   <wp:postmeta>
     <wp:meta_key>_pingme</wp:meta_key>
     <wp:meta_value><![CDATA[1]]></wp:meta_value>
@@ -192,15 +199,15 @@
   </wp:postmeta>
 </item>
 <item>
-  <title><![CDATA[Use logical spacing]]></title>
+  <title><![CDATA[۳]]></title>
   <link>https://example.test/third-note/</link>
   <pubDate>Mon, 09 Nov 2026 10:00:00 +0000</pubDate>
   <dc:creator>theme-studio</dc:creator>
   <guid isPermaLink="false">https://example.test/third-note/</guid>
   <description/>
-  <content:encoded><![CDATA[<!-- wp:paragraph --><p dir="auto">Replace a left margin with margin-inline-start when the space belongs at the beginning of a line.</p><!-- /wp:paragraph -->]]></content:encoded>
+  <content:encoded><![CDATA[<!-- wp:paragraph --><p dir="auto">اگر فاصله باید ابتدای سطر باشد، به جای margin-left از margin-inline-start استفاده کنید.</p><!-- /wp:paragraph -->]]></content:encoded>
   <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-  <wp:post_id>54</wp:post_id>
+  <wp:post_id>280</wp:post_id>
   <wp:post_date>2026-11-09 10:00:00</wp:post_date>
   <wp:post_date_gmt>2026-11-09 10:00:00</wp:post_date_gmt>
   <wp:post_modified>2026-11-09 10:00:00</wp:post_modified>
@@ -214,9 +221,9 @@
   <wp:post_type>post</wp:post_type>
   <wp:post_password/>
   <wp:is_sticky>0</wp:is_sticky>
-  <category domain="category" nicename="field-notes"><![CDATA[Field notes]]></category>
-  <category domain="post_tag" nicename="fieldwork"><![CDATA[Fieldwork]]></category>
-  <category domain="post_tag" nicename="notebook"><![CDATA[Notebook]]></category>
+  <category domain="post_tag" nicename="notebook"><![CDATA[دفترچه]]></category>
+  <category domain="post_tag" nicename="fieldwork"><![CDATA[مشاهده‌ها]]></category>
+  <category domain="category" nicename="field-notes"><![CDATA[یادداشت‌ها]]></category>
   <wp:postmeta>
     <wp:meta_key>_pingme</wp:meta_key>
     <wp:meta_value><![CDATA[1]]></wp:meta_value>
@@ -227,19 +234,19 @@
   </wp:postmeta>
 </item>
 <item>
-  <title><![CDATA[About]]></title>
+  <title><![CDATA[درباره]]></title>
   <link>https://example.test/about/</link>
-  <pubDate>Wed, 16 Dec 2026 21:37:23 +0000</pubDate>
+  <pubDate>Wed, 16 Dec 2026 22:31:51 +0000</pubDate>
   <dc:creator>theme-studio</dc:creator>
   <guid isPermaLink="false">https://example.test/about/</guid>
   <description/>
   <content:encoded><![CDATA[<!-- wp:paragraph --><p dir="auto">Small fixes for the front end.</p><!-- /wp:paragraph -->]]></content:encoded>
   <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-  <wp:post_id>55</wp:post_id>
-  <wp:post_date>2026-12-16 21:37:23</wp:post_date>
-  <wp:post_date_gmt>2026-12-16 21:37:23</wp:post_date_gmt>
-  <wp:post_modified>2026-12-16 21:37:23</wp:post_modified>
-  <wp:post_modified_gmt>2026-12-16 21:37:23</wp:post_modified_gmt>
+  <wp:post_id>281</wp:post_id>
+  <wp:post_date>2026-12-16 22:31:51</wp:post_date>
+  <wp:post_date_gmt>2026-12-16 22:31:51</wp:post_date_gmt>
+  <wp:post_modified>2026-12-16 22:31:51</wp:post_modified>
+  <wp:post_modified_gmt>2026-12-16 22:31:51</wp:post_modified_gmt>
   <wp:comment_status>closed</wp:comment_status>
   <wp:ping_status>closed</wp:ping_status>
   <wp:post_name>about</wp:post_name>
@@ -251,19 +258,19 @@
   <wp:is_sticky>0</wp:is_sticky>
 </item>
 <item>
-  <title><![CDATA[Work]]></title>
+  <title><![CDATA[کارها]]></title>
   <link>https://example.test/work/</link>
-  <pubDate>Wed, 16 Dec 2026 21:37:23 +0000</pubDate>
+  <pubDate>Wed, 16 Dec 2026 22:31:51 +0000</pubDate>
   <dc:creator>theme-studio</dc:creator>
   <guid isPermaLink="false">https://example.test/work/</guid>
   <description/>
   <content:encoded><![CDATA[<!-- wp:paragraph --><p dir="auto">Small fixes for the front end.</p><!-- /wp:paragraph -->]]></content:encoded>
   <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-  <wp:post_id>57</wp:post_id>
-  <wp:post_date>2026-12-16 21:37:23</wp:post_date>
-  <wp:post_date_gmt>2026-12-16 21:37:23</wp:post_date_gmt>
-  <wp:post_modified>2026-12-16 21:37:23</wp:post_modified>
-  <wp:post_modified_gmt>2026-12-16 21:37:23</wp:post_modified_gmt>
+  <wp:post_id>283</wp:post_id>
+  <wp:post_date>2026-12-16 22:31:51</wp:post_date>
+  <wp:post_date_gmt>2026-12-16 22:31:51</wp:post_date_gmt>
+  <wp:post_modified>2026-12-16 22:31:51</wp:post_modified>
+  <wp:post_modified_gmt>2026-12-16 22:31:51</wp:post_modified_gmt>
   <wp:comment_status>closed</wp:comment_status>
   <wp:ping_status>closed</wp:ping_status>
   <wp:post_name>work</wp:post_name>
@@ -275,19 +282,19 @@
   <wp:is_sticky>0</wp:is_sticky>
 </item>
 <item>
-  <title><![CDATA[Contact]]></title>
+  <title><![CDATA[تماس]]></title>
   <link>https://example.test/contact/</link>
-  <pubDate>Wed, 16 Dec 2026 21:37:23 +0000</pubDate>
+  <pubDate>Wed, 16 Dec 2026 22:31:51 +0000</pubDate>
   <dc:creator>theme-studio</dc:creator>
   <guid isPermaLink="false">https://example.test/contact/</guid>
   <description/>
   <content:encoded><![CDATA[<!-- wp:paragraph --><p dir="auto">Small fixes for the front end.</p><!-- /wp:paragraph -->]]></content:encoded>
   <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-  <wp:post_id>59</wp:post_id>
-  <wp:post_date>2026-12-16 21:37:23</wp:post_date>
-  <wp:post_date_gmt>2026-12-16 21:37:23</wp:post_date_gmt>
-  <wp:post_modified>2026-12-16 21:37:23</wp:post_modified>
-  <wp:post_modified_gmt>2026-12-16 21:37:23</wp:post_modified_gmt>
+  <wp:post_id>285</wp:post_id>
+  <wp:post_date>2026-12-16 22:31:51</wp:post_date>
+  <wp:post_date_gmt>2026-12-16 22:31:51</wp:post_date_gmt>
+  <wp:post_modified>2026-12-16 22:31:51</wp:post_modified>
+  <wp:post_modified_gmt>2026-12-16 22:31:51</wp:post_modified_gmt>
   <wp:comment_status>closed</wp:comment_status>
   <wp:ping_status>closed</wp:ping_status>
   <wp:post_name>contact</wp:post_name>
