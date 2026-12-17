@@ -1,0 +1,27 @@
+/* South Azerbaijani text needs glyphs not present in some original theme fonts. */
+@font-face {
+    font-family: "Theme Arabic";
+    src: url("fonts/NotoSansArabic-Regular.woff") format("woff");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200F, U+25CC, U+FB50-FDFF, U+FE70-FEFF;
+}
+
+@font-face {
+    font-family: "Theme Arabic";
+    src: url("fonts/NotoSansArabic-Bold.woff") format("woff");
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200F, U+25CC, U+FB50-FDFF, U+FE70-FEFF;
+}
+
+html[lang="azb"] body,
+html[lang="azb"] body :where(h1, h2, h3, h4, h5, h6, p, a, li, label, input, textarea, select, button, time, figcaption):where(:not(.glyphicon, .fa)) {
+    font-family: "Theme Arabic", system-ui, sans-serif;
+}
+
+html[lang="azb"] body :where(button, input, textarea, select) {
+    letter-spacing: normal;
+}

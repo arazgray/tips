@@ -1,0 +1,119 @@
+# Translations for tips.
+# Distributed under the same license as tips.
+msgid ""
+msgstr ""
+"Project-Id-Version: tips VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-17 00:00+0000\n"
+"PO-Revision-Date: 2026-12-17 00:00+0000\n"
+"Last-Translator: Theme contributors\n"
+"Language: tr_TR\n"
+"Language-Team: tr_TR <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#. Author of the theme
+#: footer.php:10 style.css:4
+msgid "Araz Gray"
+msgstr "Araz Gray"
+
+#: 404.php:4 index.php:29 single.php:31
+msgid "404 — Page not found."
+msgstr "404 — Sayfa bulunamadı."
+
+#: 404.php:4 index.php:29 single.php:31
+msgid "The page may be gone or the link may be wrong."
+msgstr "Sayfa kaldırılmış veya bağlantı yanlış olabilir."
+
+#: comments.php:15
+msgid "Your comment"
+msgstr "Yorumunuz"
+
+#. translators: %s: Current year.
+#: footer.php:8
+#, python-format
+msgid "Copyright © %s. All rights reserved."
+msgstr "Telif hakkı © %s. Tüm hakları saklıdır."
+
+#: footer.php:10
+msgid "Design:"
+msgstr "Tasarım:"
+
+#: functions.php:68
+msgid "Footer"
+msgstr "Alt bilgi"
+
+#: functions/theme-language.php:35
+msgid "Select a valid theme language."
+msgstr "Geçerli bir tema dili seçin."
+
+#: functions/theme-language.php:43
+msgid "Theme Settings"
+msgstr "Tema ayarları"
+
+#: functions/theme-language.php:81
+msgid "Theme Language"
+msgstr "Tema dili"
+
+#: functions/theme-language.php:84
+msgid "Use WordPress Site Language"
+msgstr "WordPress site dilini kullan"
+
+#: functions/theme-language.php:89
+msgid ""
+"Changes the public theme interface and text direction. The dashboard and your content are "
+"not changed."
+msgstr ""
+"Sitenin ziyaretçilere görünen arayüzünü ve yazı yönünü değiştirir. Yönetim paneli ve "
+"içerikleriniz değişmez."
+
+#: header.php:15 header.php:16
+msgid "Email newsletter"
+msgstr "E-posta bülteni"
+
+#: header.php:20 index.php:9 search.php:9 single.php:9
+msgid "Facebook"
+msgstr "Facebook"
+
+#: header.php:22
+msgid "RSS feed"
+msgstr "RSS akışı"
+
+#: header.php:32
+msgid "CSS Tips"
+msgstr "CSS İpuçları"
+
+#: header.php:36
+msgid "User interfaces"
+msgstr "Kullanıcı arayüzleri"
+
+#: header.php:39
+msgid "Search for a keyword"
+msgstr "Bir anahtar kelime ara"
+
+#: header.php:39 header.php:40
+msgid "Search"
+msgstr "Ara"
+
+#: index.php:11 search.php:11 single.php:11
+msgid "Email"
+msgstr "E-posta"
+
+#: index.php:15 search.php:15
+msgid "Continue reading"
+msgstr "Okumaya devam et"
+
+#: index.php:24 single.php:26
+msgid "Newer posts"
+msgstr "Daha yeni yazılar"
+
+#: index.php:25 single.php:27
+msgid "Older posts"
+msgstr "Daha eski yazılar"
+
+#: search.php:25
+msgid "Nothing found. Try searching for something else."
+msgstr "Hiçbir şey bulunamadı. Başka bir şey aramayı deneyin."

@@ -1,0 +1,453 @@
+# Theme contributors' translations of WordPress front-end strings (GPL-2.0-or-later).
+msgid ""
+msgstr ""
+"Project-Id-Version: WordPress front-end messages VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-17 00:00+0000\n"
+"PO-Revision-Date: 2026-12-17 00:00+0000\n"
+"Last-Translator: Theme contributors\n"
+"Language: az\n"
+"Language-Team: az <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+msgid "Archives"
+msgstr "Arxiv"
+
+msgctxt "category archive title prefix"
+msgid "Category:"
+msgstr "Bölmə:"
+
+msgctxt "tag archive title prefix"
+msgid "Tag:"
+msgstr "Teq:"
+
+msgctxt "author archive title prefix"
+msgid "Author:"
+msgstr "Müəllif:"
+
+msgctxt "date archive title prefix"
+msgid "Year:"
+msgstr "İl:"
+
+msgctxt "date archive title prefix"
+msgid "Month:"
+msgstr "Ay:"
+
+msgctxt "date archive title prefix"
+msgid "Day:"
+msgstr "Gün:"
+
+msgctxt "post type archive title prefix"
+msgid "Archives:"
+msgstr "Arxiv:"
+
+#, python-format
+msgid "Page %s"
+msgstr "Səhifə %s"
+
+msgid "Page not found"
+msgstr "Səhifə tapılmadı"
+
+#, python-format
+msgid "Search Results for &#8220;%s&#8221;"
+msgstr "&#8220;%s&#8221; üçün axtarış nəticələri"
+
+msgctxt "label"
+msgid "Search for:"
+msgstr "Axtar:"
+
+msgctxt "placeholder"
+msgid "Search &hellip;"
+msgstr "Axtar &hellip;"
+
+msgctxt "submit button"
+msgid "Search"
+msgstr "Axtar"
+
+msgid "Search"
+msgstr "Axtar"
+
+msgid "Pages:"
+msgstr "Səhifələr:"
+
+msgid "Next page"
+msgstr "Növbəti səhifə"
+
+msgid "Previous page"
+msgstr "Əvvəlki səhifə"
+
+msgid "Next"
+msgstr "Növbəti"
+
+msgid "Previous"
+msgstr "Əvvəlki"
+
+msgid "Next &raquo;"
+msgstr "Növbəti &raquo;"
+
+msgid "&laquo; Previous"
+msgstr "&laquo; Əvvəlki"
+
+msgid "Post navigation"
+msgstr "Yazılar arasında keçid"
+
+msgid "Posts navigation"
+msgstr "Yazılar arasında keçid"
+
+msgid "Comments navigation"
+msgstr "Şərhlər arasında keçid"
+
+msgid "Name"
+msgstr "Ad"
+
+msgid "Email"
+msgstr "E-poçt"
+
+msgid "Website"
+msgstr "Veb-sayt"
+
+msgid "Save my name, email, and website in this browser for the next time I comment."
+msgstr ""
+"Növbəti dəfə şərh yazanda istifadə etmək üçün adımı, e-poçt ünvanımı və saytımı bu "
+"brauzerdə saxla."
+
+msgctxt "noun"
+msgid "Comment"
+msgstr "Şərh"
+
+#, python-format
+msgid "You must be <a href=\"%s\">logged in</a> to post a comment."
+msgstr "Şərh yazmaq üçün <a href=\"%s\">daxil olun</a>."
+
+msgid "Logged in as %1$s. <a href=\"%2$s\">Edit your profile</a>. <a href=\"%3$s\">Log out?</a>"
+msgstr ""
+"%1$s kimi daxil olmusunuz. <a href=\"%2$s\">Profilinizi düzəldin</a>. <a "
+"href=\"%3$s\">Çıxmaq istəyirsiniz?</a>"
+
+msgid "Your email address will not be published."
+msgstr "E-poçt ünvanınız dərc edilməyəcək."
+
+#, python-format
+msgid "Required fields are marked %s"
+msgstr "Məcburi xanalar %s ilə işarələnib"
+
+msgid "Leave a Reply"
+msgstr "Cavab yaz"
+
+#, python-format
+msgid "Leave a Reply to %s"
+msgstr "%s adlı istifadəçiyə cavab yaz"
+
+msgid "Cancel reply"
+msgstr "Cavabı ləğv et"
+
+msgid "Post Comment"
+msgstr "Şərhi göndər"
+
+msgctxt "verb"
+msgid "Reply"
+msgstr "Cavab yaz"
+
+#, python-format
+msgid "Reply to %s"
+msgstr "%s adlı istifadəçiyə cavab yaz"
+
+msgid "Log in to Reply"
+msgstr "Cavab yazmaq üçün daxil olun"
+
+msgid "Log in to leave a Comment"
+msgstr "Şərh yazmaq üçün daxil olun"
+
+msgid "Your comment is awaiting moderation."
+msgstr "Şərhiniz təsdiq gözləyir."
+
+msgid ""
+"Your comment is awaiting moderation. This is a preview; your comment will be visible after "
+"it has been approved."
+msgstr "Şərhiniz təsdiq gözləyir. Yalnız önizləmədir; şərhiniz təsdiqləndikdən sonra görünəcək."
+
+msgid "No Comments"
+msgstr "Şərh yoxdur"
+
+msgid "1 Comment"
+msgstr "1 şərh"
+
+#, python-format
+msgid "No Comments<span class=\"screen-reader-text\"> on %s</span>"
+msgstr "Şərh yoxdur<span class=\"screen-reader-text\"> — %s</span>"
+
+#, python-format
+msgid "1 Comment<span class=\"screen-reader-text\"> on %s</span>"
+msgstr "1 şərh<span class=\"screen-reader-text\"> — %s</span>"
+
+#, python-format
+msgid "Comments Off<span class=\"screen-reader-text\"> on %s</span>"
+msgstr "Şərhlər bağlıdır<span class=\"screen-reader-text\"> — %s</span>"
+
+msgid "%1$s Comment<span class=\"screen-reader-text\"> on %2$s</span>"
+msgid_plural "%1$s Comments<span class=\"screen-reader-text\"> on %2$s</span>"
+msgstr[0] "%1$s şərh<span class=\"screen-reader-text\"> — %2$s</span>"
+msgstr[1] "%1$s şərh<span class=\"screen-reader-text\"> — %2$s</span>"
+
+#, python-format
+msgid "%s Comment"
+msgid_plural "%s Comments"
+msgstr[0] "%s şərh"
+msgstr[1] "%s şərh"
+
+msgid "%1$s at %2$s"
+msgstr "%1$s, saat %2$s"
+
+msgid "Edit"
+msgstr "Redaktə et"
+
+msgid "Edit This"
+msgstr "Bunu redaktə et"
+
+msgid "Enter your password to view comments."
+msgstr "Şərhləri görmək üçün parolu daxil edin."
+
+msgid "Password:"
+msgstr "Parol:"
+
+msgid "Submit"
+msgstr "Göndər"
+
+msgid "This content is password protected. To view it please enter your password below:"
+msgstr "Bu məzmun parolla qorunur. Baxmaq üçün parolu aşağıya yazın:"
+
+msgid "Log in"
+msgstr "Daxil ol"
+
+msgid "Log out"
+msgstr "Çıx"
+
+msgid "Home"
+msgstr "Ana səhifə"
+
+msgid "Recent Posts"
+msgstr "Son yazılar"
+
+msgid "Recent Comments"
+msgstr "Son şərhlər"
+
+msgid "Categories"
+msgstr "Bölmələr"
+
+msgid "Calendar"
+msgstr "Təqvim"
+
+msgid "Tags"
+msgstr "Teqlər"
+
+msgid "Sunday"
+msgstr "Bazar"
+
+msgid "Sun"
+msgstr "B"
+
+msgctxt "Sunday initial"
+msgid "S"
+msgstr "B"
+
+msgid "Monday"
+msgstr "Bazar ertəsi"
+
+msgid "Mon"
+msgstr "Be"
+
+msgctxt "Monday initial"
+msgid "M"
+msgstr "Be"
+
+msgid "Tuesday"
+msgstr "Çərşənbə axşamı"
+
+msgid "Tue"
+msgstr "Ça"
+
+msgctxt "Tuesday initial"
+msgid "T"
+msgstr "Ça"
+
+msgid "Wednesday"
+msgstr "Çərşənbə"
+
+msgid "Wed"
+msgstr "Ç"
+
+msgctxt "Wednesday initial"
+msgid "W"
+msgstr "Ç"
+
+msgid "Thursday"
+msgstr "Cümə axşamı"
+
+msgid "Thu"
+msgstr "Ca"
+
+msgctxt "Thursday initial"
+msgid "T"
+msgstr "Ca"
+
+msgid "Friday"
+msgstr "Cümə"
+
+msgid "Fri"
+msgstr "C"
+
+msgctxt "Friday initial"
+msgid "F"
+msgstr "C"
+
+msgid "Saturday"
+msgstr "Şənbə"
+
+msgid "Sat"
+msgstr "Ş"
+
+msgctxt "Saturday initial"
+msgid "S"
+msgstr "Ş"
+
+msgid "January"
+msgstr "yanvar"
+
+msgctxt "genitive"
+msgid "January"
+msgstr "yanvar"
+
+msgctxt "January abbreviation"
+msgid "Jan"
+msgstr "yan"
+
+msgid "February"
+msgstr "fevral"
+
+msgctxt "genitive"
+msgid "February"
+msgstr "fevral"
+
+msgctxt "February abbreviation"
+msgid "Feb"
+msgstr "fev"
+
+msgid "March"
+msgstr "mart"
+
+msgctxt "genitive"
+msgid "March"
+msgstr "mart"
+
+msgctxt "March abbreviation"
+msgid "Mar"
+msgstr "mar"
+
+msgid "April"
+msgstr "aprel"
+
+msgctxt "genitive"
+msgid "April"
+msgstr "aprel"
+
+msgctxt "April abbreviation"
+msgid "Apr"
+msgstr "apr"
+
+msgid "May"
+msgstr "may"
+
+msgctxt "genitive"
+msgid "May"
+msgstr "may"
+
+msgctxt "May abbreviation"
+msgid "May"
+msgstr "may"
+
+msgid "June"
+msgstr "iyun"
+
+msgctxt "genitive"
+msgid "June"
+msgstr "iyun"
+
+msgctxt "June abbreviation"
+msgid "Jun"
+msgstr "iyn"
+
+msgid "July"
+msgstr "iyul"
+
+msgctxt "genitive"
+msgid "July"
+msgstr "iyul"
+
+msgctxt "July abbreviation"
+msgid "Jul"
+msgstr "iyl"
+
+msgid "August"
+msgstr "avqust"
+
+msgctxt "genitive"
+msgid "August"
+msgstr "avqust"
+
+msgctxt "August abbreviation"
+msgid "Aug"
+msgstr "avq"
+
+msgid "September"
+msgstr "sentyabr"
+
+msgctxt "genitive"
+msgid "September"
+msgstr "sentyabr"
+
+msgctxt "September abbreviation"
+msgid "Sep"
+msgstr "sen"
+
+msgid "October"
+msgstr "oktyabr"
+
+msgctxt "genitive"
+msgid "October"
+msgstr "oktyabr"
+
+msgctxt "October abbreviation"
+msgid "Oct"
+msgstr "okt"
+
+msgid "November"
+msgstr "noyabr"
+
+msgctxt "genitive"
+msgid "November"
+msgstr "noyabr"
+
+msgctxt "November abbreviation"
+msgid "Nov"
+msgstr "noy"
+
+msgid "December"
+msgstr "dekabr"
+
+msgctxt "genitive"
+msgid "December"
+msgstr "dekabr"
+
+msgctxt "December abbreviation"
+msgid "Dec"
+msgstr "dek"
+
+msgid "number_format_decimal_point"
+msgstr ","
+
+msgid "number_format_thousands_sep"
+msgstr "."
