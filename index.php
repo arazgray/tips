@@ -16,6 +16,7 @@
                 <!-- Tags -->
                 <ul id="tags">
                 <?php the_tags('<li class="fa fa-slack"><span>','</span></li><li class="fa fa-slack"><span>','</span></li>'); ?>
+                </ul>
             </div>
         </article>
       <?php endwhile; ?>

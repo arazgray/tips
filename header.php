@@ -12,15 +12,14 @@
       <div class="container">
         <div class="navbar-header">
              <form id="subscription" class="input-group" method="post" action="<?php echo esc_url( add_query_arg( 'na', 's', home_url( '/' ) ) ); ?>">
-                <button class="btn glyphicon glyphicon-envelope" type="submit" aria-label="<?php esc_attr_e( 'Email newsletter', 'tips' ); ?>" <?php disabled( ! class_exists( 'Newsletter' ) ); ?>></button>
                 <input class="form-control" type="email" name="ne" placeholder="<?php esc_attr_e( 'Email newsletter', 'tips' ); ?>" aria-label="<?php esc_attr_e( 'Email newsletter', 'tips' ); ?>" required <?php disabled( ! class_exists( 'Newsletter' ) ); ?>>
+                <button class="btn glyphicon glyphicon-envelope" type="submit" aria-label="<?php esc_attr_e( 'Email newsletter', 'tips' ); ?>" <?php disabled( ! class_exists( 'Newsletter' ) ); ?>></button>
             </form>
         </div>
          <div id="socials" class="input-group">
-           <a href="https://facebook.com/csstipsir"><button id="sc-fb" class="btn btn"><i class="fa fa-facebook"></i></button></a>
-           <a href="https://twitter.com/csstipsir"><button id="sc-tw" class="btn"><i class="fa fa-twitter"></i></button></a>
-           <a href="https://google.com/+csstipsir"><button id="sc-plus" class="btn"><i class="fa fa-google-plus"></i></button></a>
-        </div>
+           <a href="https://facebook.com/csstipsir" id="sc-fb" class="btn" aria-label="<?php esc_attr_e( 'Facebook', 'tips' ); ?>"><i class="fa fa-facebook" aria-hidden="true"></i></a>
+           <a href="https://twitter.com/csstipsir" id="sc-tw" class="btn" aria-label="<?php esc_attr_e( 'X', 'tips' ); ?>"><i class="fa fa-twitter" aria-hidden="true"></i></a>
+           <a href="<?php echo esc_url( get_feed_link() ); ?>" id="sc-plus" class="btn" aria-label="<?php esc_attr_e( 'RSS feed', 'tips' ); ?>"><i class="fa fa-rss" aria-hidden="true"></i></a>
         </div>
       </div>
     </div>
@@ -37,8 +36,8 @@
         ?> <span><?php esc_html_e( 'User interfaces', 'tips' ); ?></span></h1>
         <p><?php bloginfo('description'); ?></p>
         <form id="searchbox" class="input-group input-group-lg" role="search" action="<?php echo esc_url( home_url() ); ?>">
-            <button class="btn-lg glyphicon glyphicon-search" type="submit" title="<?php esc_attr_e( 'Search', 'tips' ); ?>"></button>
             <input class="form-control" type="text" name="s" placeholder="<?php esc_attr_e( 'Search for a keyword', 'tips' ); ?>" aria-label="<?php esc_attr_e( 'Search', 'tips' ); ?>">
+            <button class="btn-lg glyphicon glyphicon-search" type="submit" aria-label="<?php esc_attr_e( 'Search', 'tips' ); ?>"></button>
         </form>
       </div>
     </div>

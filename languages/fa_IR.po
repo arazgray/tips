@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-17T04:25:08+00:00\n"
-"Project-Id-Version: Tips 2.0.1\n"
+"POT-Creation-Date: 2026-12-17T06:37:07+00:00\n"
+"Project-Id-Version: Tips 2.0.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/tips\n"
 "X-Domain: tips\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -31,8 +31,9 @@ msgstr ""
 
 #. Author of the theme
 #: style.css:4
+#: footer.php:10
 msgid "Araz Gray"
-msgstr ""
+msgstr "آراز گری"
 
 #. Author URI of the theme
 #: style.css:5
@@ -40,16 +41,14 @@ msgid "https://arazgray.com/"
 msgstr ""
 
 #: 404.php:4
-#: index.php:28
-#: search.php:24
-#: single.php:30
+#: index.php:29
+#: single.php:31
 msgid "404 — Page not found."
 msgstr "خطای 404 - چیزی پیدا نشد."
 
 #: 404.php:4
-#: index.php:28
-#: search.php:24
-#: single.php:30
+#: index.php:29
+#: single.php:31
 msgid "The page may be gone or the link may be wrong."
 msgstr "اونطوری نگا نکن بابا، یا پاک شده یا لینکی که باهاش اومدی مورد داره."
 
@@ -57,7 +56,17 @@ msgstr "اونطوری نگا نکن بابا، یا پاک شده یا لینک
 msgid "Your comment"
 msgstr "دیدگاه شما"
 
-#: functions.php:67
+#. translators: %s: Current year.
+#: footer.php:8
+#, php-format
+msgid "Copyright © %s. All rights reserved."
+msgstr "کپی‌رایت © %s — تمامی حقوق محفوظ است."
+
+#: footer.php:10
+msgid "Design:"
+msgstr "طراحی:"
+
+#: functions.php:65
 msgid "Footer"
 msgstr "پابرگ"
 
@@ -66,30 +75,36 @@ msgstr "پابرگ"
 msgid "Email newsletter"
 msgstr "خبرنامه ایمیلی"
 
-#: header.php:37
-msgid "User interfaces"
-msgstr "رابط کاربری"
-
-#: header.php:40
-#: header.php:41
-msgid "Search"
-msgstr "جستجو"
-
-#: header.php:41
-msgid "Search for a keyword"
-msgstr "کلیدواژه مورد نظر را جستجو کنید"
-
+#: header.php:20
 #: index.php:9
 #: search.php:9
 #: single.php:9
 msgid "Facebook"
 msgstr "فیسبوک"
 
+#: header.php:21
 #: index.php:10
 #: search.php:10
 #: single.php:10
 msgid "X"
 msgstr "ایکس"
+
+#: header.php:22
+msgid "RSS feed"
+msgstr "خوراک RSS"
+
+#: header.php:36
+msgid "User interfaces"
+msgstr "رابط کاربری"
+
+#: header.php:39
+msgid "Search for a keyword"
+msgstr "کلیدواژه مورد نظر را جستجو کنید"
+
+#: header.php:39
+#: header.php:40
+msgid "Search"
+msgstr "جستجو"
 
 #: index.php:11
 #: search.php:11
@@ -102,12 +117,16 @@ msgstr "ایمیل"
 msgid "Continue reading"
 msgstr "ادامه مطلب"
 
-#: index.php:23
-#: single.php:25
+#: index.php:24
+#: single.php:26
 msgid "Newer posts"
 msgstr "نوشته‌های جدیدتر"
 
-#: index.php:24
-#: single.php:26
+#: index.php:25
+#: single.php:27
 msgid "Older posts"
 msgstr "نوشته‌های قدیمی‌تر"
+
+#: search.php:25
+msgid "Nothing found. Try searching for something else."
+msgstr "چیزی پیدا نشد. عبارت دیگری را جست‌وجو کنید."

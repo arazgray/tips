@@ -3,7 +3,7 @@ if ( post_password_required() ) {
     return;
 }
 ?>
-<div class="container">
+<div class="comments">
     <?php if ( have_comments() ) : ?>
         <ol class="comment-list">
             <?php wp_list_comments( array( 'avatar_size' => 0 ) ); ?>

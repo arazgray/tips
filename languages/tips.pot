@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-17T04:25:08+00:00\n"
-"Project-Id-Version: Tips 2.0.1\n"
+"POT-Creation-Date: 2026-12-17T06:37:07+00:00\n"
+"Project-Id-Version: Tips 2.0.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/tips\n"
 "X-Domain: tips\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -31,6 +31,7 @@ msgstr ""
 
 #. Author of the theme
 #: style.css:4
+#: footer.php:10
 msgid "Araz Gray"
 msgstr ""
 
@@ -40,16 +41,14 @@ msgid "https://arazgray.com/"
 msgstr ""
 
 #: 404.php:4
-#: index.php:28
-#: search.php:24
-#: single.php:30
+#: index.php:29
+#: single.php:31
 msgid "404 — Page not found."
 msgstr ""
 
 #: 404.php:4
-#: index.php:28
-#: search.php:24
-#: single.php:30
+#: index.php:29
+#: single.php:31
 msgid "The page may be gone or the link may be wrong."
 msgstr ""
 
@@ -57,7 +56,17 @@ msgstr ""
 msgid "Your comment"
 msgstr ""
 
-#: functions.php:67
+#. translators: %s: Current year.
+#: footer.php:8
+#, php-format
+msgid "Copyright © %s. All rights reserved."
+msgstr ""
+
+#: footer.php:10
+msgid "Design:"
+msgstr ""
+
+#: functions.php:65
 msgid "Footer"
 msgstr ""
 
@@ -66,29 +75,35 @@ msgstr ""
 msgid "Email newsletter"
 msgstr ""
 
-#: header.php:37
-msgid "User interfaces"
-msgstr ""
-
-#: header.php:40
-#: header.php:41
-msgid "Search"
-msgstr ""
-
-#: header.php:41
-msgid "Search for a keyword"
-msgstr ""
-
+#: header.php:20
 #: index.php:9
 #: search.php:9
 #: single.php:9
 msgid "Facebook"
 msgstr ""
 
+#: header.php:21
 #: index.php:10
 #: search.php:10
 #: single.php:10
 msgid "X"
+msgstr ""
+
+#: header.php:22
+msgid "RSS feed"
+msgstr ""
+
+#: header.php:36
+msgid "User interfaces"
+msgstr ""
+
+#: header.php:39
+msgid "Search for a keyword"
+msgstr ""
+
+#: header.php:39
+#: header.php:40
+msgid "Search"
 msgstr ""
 
 #: index.php:11
@@ -102,12 +117,16 @@ msgstr ""
 msgid "Continue reading"
 msgstr ""
 
-#: index.php:23
-#: single.php:25
+#: index.php:24
+#: single.php:26
 msgid "Newer posts"
 msgstr ""
 
-#: index.php:24
-#: single.php:26
+#: index.php:25
+#: single.php:27
 msgid "Older posts"
+msgstr ""
+
+#: search.php:25
+msgid "Nothing found. Try searching for something else."
 msgstr ""

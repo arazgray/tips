@@ -16,12 +16,13 @@
                 <!-- Tags -->
                 <ul id="tags">
                 <?php the_tags('<li class="fa fa-slack"><span>','</span></li><li class="fa fa-slack"><span>','</span></li>'); ?>
+                </ul>
             </div>
         </article>
       <?php endwhile; ?>
       <?php else : ?>
            <span id="no-post">
-              <h2><?php esc_html_e( '404 — Page not found.', 'tips' ); ?><br><span><?php esc_html_e( 'The page may be gone or the link may be wrong.', 'tips' ); ?></span></h2><br>
+              <h2><?php esc_html_e( 'Nothing found. Try searching for something else.', 'tips' ); ?></h2><br>
            </span>
        <?php endif; ?>
     </div> <!-- /container -->

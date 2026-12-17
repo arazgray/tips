@@ -2,13 +2,14 @@
       <div class="container">
 
           <div class="row widget-area">
-            <?php if ( ! dynamic_sidebar( 'footer' ) ) : ?>
-            <?php endif; // end sidebar widget area ?>
-                 کپی‌رایت &copy; <?php echo Date('Y'); ?> - تمامی حقوق محفوظ است.<br>
-                طراحی: <a href="https://arazgray.com/">آراز غلامی</a>
+            <?php dynamic_sidebar( 'footer' ); ?>
+            <?php
+            /* translators: %s: Current year. */
+            printf( esc_html__( 'Copyright © %s. All rights reserved.', 'tips' ), esc_html( wp_date( 'Y' ) ) );
+            ?><br>
+            <?php esc_html_e( 'Design:', 'tips' ); ?> <a href="https://arazgray.com/"><?php esc_html_e( 'Araz Gray', 'tips' ); ?></a>
             </div>
           </div>
-      </div>
     </footer>
 
 
