@@ -2,9 +2,9 @@
 
 The original gray and teal CSSTips design, with the search masthead and narrow article title gutter.
 
-![Original Tips screenshot](screenshot.png)
+![Tips running on WordPress 7.2](docs/restored.png)
 
-[See the restored theme running on WordPress 7.2](docs/restored.png)
+[Original screenshot](docs/original-screenshot.png)
 
 ## Install
 
