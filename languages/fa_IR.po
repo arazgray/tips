@@ -1,0 +1,113 @@
+# Copyright (C) 2026 Araz Gray
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-17T04:25:08+00:00\n"
+"Project-Id-Version: Tips 2.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/tips\n"
+"X-Domain: tips\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Theme Name of the theme
+#: style.css:2
+msgid "Tips"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css:3
+msgid "https://github.com/arazgray/tips"
+msgstr ""
+
+#. Description of the theme
+#: style.css:7
+msgid "The original Tips classic WordPress theme."
+msgstr ""
+
+#. Author of the theme
+#: style.css:4
+msgid "Araz Gray"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css:5
+msgid "https://arazgray.com/"
+msgstr ""
+
+#: 404.php:4
+#: index.php:28
+#: search.php:24
+#: single.php:30
+msgid "404 — Page not found."
+msgstr "خطای 404 - چیزی پیدا نشد."
+
+#: 404.php:4
+#: index.php:28
+#: search.php:24
+#: single.php:30
+msgid "The page may be gone or the link may be wrong."
+msgstr "اونطوری نگا نکن بابا، یا پاک شده یا لینکی که باهاش اومدی مورد داره."
+
+#: comments.php:15
+msgid "Your comment"
+msgstr "دیدگاه شما"
+
+#: functions.php:67
+msgid "Footer"
+msgstr "پابرگ"
+
+#: header.php:15
+#: header.php:16
+msgid "Email newsletter"
+msgstr "خبرنامه ایمیلی"
+
+#: header.php:37
+msgid "User interfaces"
+msgstr "رابط کاربری"
+
+#: header.php:40
+#: header.php:41
+msgid "Search"
+msgstr "جستجو"
+
+#: header.php:41
+msgid "Search for a keyword"
+msgstr "کلیدواژه مورد نظر را جستجو کنید"
+
+#: index.php:9
+#: search.php:9
+#: single.php:9
+msgid "Facebook"
+msgstr "فیسبوک"
+
+#: index.php:10
+#: search.php:10
+#: single.php:10
+msgid "X"
+msgstr "ایکس"
+
+#: index.php:11
+#: search.php:11
+#: single.php:11
+msgid "Email"
+msgstr "ایمیل"
+
+#: index.php:15
+#: search.php:15
+msgid "Continue reading"
+msgstr "ادامه مطلب"
+
+#: index.php:23
+#: single.php:25
+msgid "Newer posts"
+msgstr "نوشته‌های جدیدتر"
+
+#: index.php:24
+#: single.php:26
+msgid "Older posts"
+msgstr "نوشته‌های قدیمی‌تر"

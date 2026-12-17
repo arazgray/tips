@@ -1,14 +1,19 @@
 /*
-Theme Name: CSSTips v1.0
-Theme URI: http://arazgholami.com/themes/csstips
-Author: Araz Gholami
-Author URI: http://arazgholami.com/
-Description: CSSTips theme for CSSTips website
-Version: 1.4
+Theme Name: Tips
+Theme URI: https://github.com/arazgray/tips
+Author: Araz Gray
+Author URI: https://arazgray.com/
+Author Email: contact@arazgray.com
+Description: The original Tips classic WordPress theme.
+Version: 2.0.1
+Requires at least: 7.2
+Tested up to: 7.2
+Requires PHP: 8.2
 License: GNU General Public License v2 or later
-License URI: http://www.gnu.org/licenses/gpl-2.0.html
-Tags: light, gray, white, one-column, fluid-layout, responsive-layout, editor-style, full-width-template, rtl-language-support
-Text Domain: CSSTips
+License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+Text Domain: tips
+Domain Path: /languages
+Tags: blog, translation-ready, rtl-language-support
 */
 /* ==========================================================================
    Some important properties
