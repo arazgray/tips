@@ -28,12 +28,24 @@ On a test site, import one file under **Tools → Import → WordPress**: [Engli
 
 ## WordPress 7.2 changes
 
+### Compatibility and original design
+
 - Restored the search masthead and narrow post-title gutter without changing the original stylesheet rules.
 - Replaced script-based sharing controls with links to share the current post.
 - Kept the `footer` widget area and connected the subscription form to the Newsletter plugin.
-- Added WordPress template hooks, dynamic document titles, and a native comment form with threaded replies.
+- Added WordPress template hooks, versioned assets, dynamic titles and descriptions, Site Icon and feed support, and native threaded comments.
 
-[Restoration PR #2](https://github.com/arazgray/tips/pull/2)
+### English and Persian
+
+- Moved the numbered gutter to the reading edge: left in English, right in Persian. Search, newsletter, and tag controls now follow the same direction.
+- Fixed the comment container at tablet widths, cleaned up the tag markup, and localized the footer and split-post links. Empty search shows a no-results message rather than a 404.
+
+### Screenshots and packaging
+
+- Added a CSS tips demo in each language, including a sample Code block. Captured both from WordPress 7.2; kept the original screenshot in `docs/`.
+- Verified on PHP 8.5. `style.css` identifies Araz Gray, the theme version, and the WordPress/PHP requirements. The ZIP keeps the `tips/` directory.
+
+[Restoration #2](https://github.com/arazgray/tips/pull/2) · [Bilingual demos #3](https://github.com/arazgray/tips/pull/3)
 
 ## Notes
 

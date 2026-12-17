@@ -1,0 +1,38 @@
+body { direction: inherit; text-align: start; }
+
+html[dir="rtl"] .navbar-header { float: right; }
+#subscription, #searchbox { display: flex; max-inline-size: 100%; }
+#subscription input, #searchbox input {
+    min-inline-size: 0;
+    border: 1px solid #ccc;
+    border-inline-end: 0;
+}
+#subscription button, #searchbox button {
+    margin: 0;
+    border-radius: 0 5px 5px 0;
+}
+html[dir="rtl"] :is(#subscription, #searchbox) button { border-radius: 5px 0 0 5px; }
+#socials a { margin-inline-end: 5px; background: #eee; }
+
+article #title, article #context, article #context ul, article #context ul li { float: inline-start; }
+article #title h2 {
+    width: fit-content;
+    min-width: min(80px, 100%);
+    max-width: 100%;
+    border-radius: 40px;
+    overflow-wrap: anywhere;
+}
+article #context ul { margin-inline-start: 15px; padding-inline-start: 0; }
+article #context ul li { margin-inline: 0 4px; }
+:is(pre, .wp-block-table) { overflow-x: auto; }
+#content .comments :is(input:not([type="checkbox"]), textarea) { max-inline-size: 100%; }
+:is(a, input, button):focus-visible { outline: 2px solid #00877d; outline-offset: 2px; }
+
+@media (max-width: 991px) {
+    article #title, article #context { float: none; }
+}
+
+@media (max-width: 767px) {
+    html[dir="rtl"] .navbar-header { float: none; }
+    #subscription { margin-inline: auto; }
+}

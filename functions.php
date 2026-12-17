@@ -22,12 +22,10 @@ function tips_assets() {
     wp_enqueue_style( 'tips-font-awesome', $uri . 'css/font-awesome.min.css', $dependencies, $version );
     $dependencies = array( 'tips-font-awesome' );
     wp_enqueue_style( 'tips', $uri . 'style.css', $dependencies, $version );
-    if ( ! is_rtl() ) {
-        wp_add_inline_style( 'tips', 'body{direction:ltr;text-align:left}' );
-    }
+    wp_enqueue_style( 'tips-layout', $uri . 'css/layout.css', array( 'tips' ), $version );
 
     if ( is_child_theme() ) {
-        wp_enqueue_style( 'tips-child', get_stylesheet_uri(), array( 'tips' ), wp_get_theme()->get( 'Version' ) );
+        wp_enqueue_style( 'tips-child', get_stylesheet_uri(), array( 'tips-layout' ), wp_get_theme()->get( 'Version' ) );
     }
     if ( is_singular() && comments_open() && get_option( 'thread_comments' ) ) {
         wp_enqueue_script( 'comment-reply' );

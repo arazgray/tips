@@ -13,10 +13,11 @@
             </div>
             <div id="context" class="col-md-10 entry">
                 <?php the_content(); ?>
-                <?php wp_link_pages('before=<br>صفحه‌ها:&after=&next_or_number=number&pagelink=%'); ?>
+                <?php wp_link_pages(); ?>
                 <!-- Tags -->
                 <ul id="tags">
                 <?php the_tags('<li class="fa fa-slack"><span>','</span></li><li class="fa fa-slack"><span>','</span></li>'); ?>
+                </ul>
             </div>
         </article>
         <?php if ( comments_open() || get_comments_number() ) comments_template(); ?>
