@@ -1,0 +1,117 @@
+# Translations for tips.
+# Distributed under the same license as tips.
+msgid ""
+msgstr ""
+"Project-Id-Version: tips VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-17 00:00+0000\n"
+"PO-Revision-Date: 2026-12-17 00:00+0000\n"
+"Last-Translator: Theme contributors\n"
+"Language: azb\n"
+"Language-Team: azb <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#. Author of the theme
+#: footer.php:10 style.css:4
+msgid "Araz Gray"
+msgstr "آراز گری"
+
+#: 404.php:4 index.php:29 single.php:31
+msgid "404 — Page not found."
+msgstr "۴۰۴ — صفحه تاپؽلمادؽ."
+
+#: 404.php:4 index.php:29 single.php:31
+msgid "The page may be gone or the link may be wrong."
+msgstr "صفحه سیلینمیش، یا باغلانتؽ یانلؽش اوْلا بیلر."
+
+#: comments.php:15
+msgid "Your comment"
+msgstr "یوْرومونوز"
+
+#. translators: %s: Current year.
+#: footer.php:8
+#, python-format
+msgid "Copyright © %s. All rights reserved."
+msgstr "مۆلّیف حوقوقو © %s. بۆتون حوقوقلار ساخْلانؽلؽر."
+
+#: footer.php:10
+msgid "Design:"
+msgstr "طراحؽ:"
+
+#: functions.php:68
+msgid "Footer"
+msgstr "آلت بؤلمه"
+
+#: functions/theme-language.php:35
+msgid "Select a valid theme language."
+msgstr "تئم اۆچون دۆزگون بیر دیل سئچین."
+
+#: functions/theme-language.php:43
+msgid "Theme Settings"
+msgstr "تئم آیارلارؽ"
+
+#: functions/theme-language.php:81
+msgid "Theme Language"
+msgstr "تئمین دیلی"
+
+#: functions/theme-language.php:84
+msgid "Use WordPress Site Language"
+msgstr "وردپرئس سایتینین دیلینی ایشلت"
+
+#: functions/theme-language.php:89
+msgid ""
+"Changes the public theme interface and text direction. The dashboard and your content are "
+"not changed."
+msgstr "سایتین گؤرۆنن اۆزۆنۆ و یازؽ یؤنۆنۆ دییشیر. ایداره بؤلمه‌سی و یازؽلارؽنؽز دییشمیر."
+
+#: header.php:15 header.php:16
+msgid "Email newsletter"
+msgstr "ائیمئیل خبرنامه‌سی"
+
+#: header.php:20 index.php:9 search.php:9 single.php:9
+msgid "Facebook"
+msgstr "فئیسبوک"
+
+#: header.php:22
+msgid "RSS feed"
+msgstr "RSS آخؽنؽ"
+
+#: header.php:32
+msgid "CSS Tips"
+msgstr "CSS ایپ‌اۇجلارؽ"
+
+#: header.php:36
+msgid "User interfaces"
+msgstr "قوللانؽجؽ اۆزلری"
+
+#: header.php:39
+msgid "Search for a keyword"
+msgstr "آچار سؤز آختار"
+
+#: header.php:39 header.php:40
+msgid "Search"
+msgstr "آختار"
+
+#: index.php:11 search.php:11 single.php:11
+msgid "Email"
+msgstr "ائیمئیل"
+
+#: index.php:15 search.php:15
+msgid "Continue reading"
+msgstr "اوْخوماغا داوام ائت"
+
+#: index.php:24 single.php:26
+msgid "Newer posts"
+msgstr "داها یئنی یازؽلار"
+
+#: index.php:25 single.php:27
+msgid "Older posts"
+msgstr "داها کؤهنه یازؽلار"
+
+#: search.php:25
+msgid "Nothing found. Try searching for something else."
+msgstr "هئچ نه تاپؽلمادؽ. باشقا بیر شئی آختارؽن."

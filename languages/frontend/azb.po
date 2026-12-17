@@ -1,0 +1,454 @@
+# Theme contributors' translations of WordPress front-end strings (GPL-2.0-or-later).
+msgid ""
+msgstr ""
+"Project-Id-Version: WordPress front-end messages VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-17 00:00+0000\n"
+"PO-Revision-Date: 2026-12-17 00:00+0000\n"
+"Last-Translator: Theme contributors\n"
+"Language: azb\n"
+"Language-Team: azb <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+msgid "Archives"
+msgstr "آرشیو"
+
+msgctxt "category archive title prefix"
+msgid "Category:"
+msgstr "بؤلمه:"
+
+msgctxt "tag archive title prefix"
+msgid "Tag:"
+msgstr "نیشان:"
+
+msgctxt "author archive title prefix"
+msgid "Author:"
+msgstr "یازار:"
+
+msgctxt "date archive title prefix"
+msgid "Year:"
+msgstr "ایل:"
+
+msgctxt "date archive title prefix"
+msgid "Month:"
+msgstr "آی:"
+
+msgctxt "date archive title prefix"
+msgid "Day:"
+msgstr "گۆن:"
+
+msgctxt "post type archive title prefix"
+msgid "Archives:"
+msgstr "آرشیو:"
+
+#, python-format
+msgid "Page %s"
+msgstr "صفحه %s"
+
+msgid "Page not found"
+msgstr "صفحه تاپؽلمادؽ"
+
+#, python-format
+msgid "Search Results for &#8220;%s&#8221;"
+msgstr "&#8220;%s&#8221; اۆچون آختارؽش نتیجه‌لری"
+
+msgctxt "label"
+msgid "Search for:"
+msgstr "آختار:"
+
+msgctxt "placeholder"
+msgid "Search &hellip;"
+msgstr "آختار &hellip;"
+
+msgctxt "submit button"
+msgid "Search"
+msgstr "آختار"
+
+msgid "Search"
+msgstr "آختار"
+
+msgid "Pages:"
+msgstr "صفحه‌لر:"
+
+msgid "Next page"
+msgstr "سونراکؽ صفحه"
+
+msgid "Previous page"
+msgstr "اؤنجه‌کی صفحه"
+
+msgid "Next"
+msgstr "سونراکؽ"
+
+msgid "Previous"
+msgstr "اؤنجه‌کی"
+
+msgid "Next &raquo;"
+msgstr "سونراکؽ &raquo;"
+
+msgid "&laquo; Previous"
+msgstr "&laquo; اؤنجه‌کی"
+
+msgid "Post navigation"
+msgstr "یازؽلار آراسؽندا گئچید"
+
+msgid "Posts navigation"
+msgstr "یازؽلار آراسؽندا گئچید"
+
+msgid "Comments navigation"
+msgstr "یوْروملار آراسؽندا گئچید"
+
+msgid "Name"
+msgstr "آد"
+
+msgid "Email"
+msgstr "ائیمئیل"
+
+msgid "Website"
+msgstr "وب‌سایت"
+
+msgid "Save my name, email, and website in this browser for the next time I comment."
+msgstr ""
+"گله‌ن دفعه یوْروم یازاندا ایشلتمک اۆچون آدؽمؽ، ائیمئیل آدرئسیمی و سایتؽمؽ بۇ مرورگرده "
+"ساخْلا."
+
+msgctxt "noun"
+msgid "Comment"
+msgstr "یوْروم"
+
+#, python-format
+msgid "You must be <a href=\"%s\">logged in</a> to post a comment."
+msgstr "یوْروم یازماق اۆچون <a href=\"%s\">گیریش ائدین</a>."
+
+msgid "Logged in as %1$s. <a href=\"%2$s\">Edit your profile</a>. <a href=\"%3$s\">Log out?</a>"
+msgstr ""
+"%1$s آدؽیلا گیریش ائتمیسینیز. <a href=\"%2$s\">پروْفیلینیزی دۆزنله‌یین</a>. <a "
+"href=\"%3$s\">چؽخماق ایسته‌ییرسینیز؟</a>"
+
+msgid "Your email address will not be published."
+msgstr "ائیمئیل آدرئسینیز یایؽلمایاجاق."
+
+#, python-format
+msgid "Required fields are marked %s"
+msgstr "یازؽلماسؽ گره‌کن خانالار %s ایله نیشانلانؽب"
+
+msgid "Leave a Reply"
+msgstr "جواب یاز"
+
+#, python-format
+msgid "Leave a Reply to %s"
+msgstr "%s آدلؽ قوللانؽجؽیا جواب یاز"
+
+msgid "Cancel reply"
+msgstr "جوابدان واز گئچ"
+
+msgid "Post Comment"
+msgstr "یوْرومو گؤندر"
+
+msgctxt "verb"
+msgid "Reply"
+msgstr "جواب یاز"
+
+#, python-format
+msgid "Reply to %s"
+msgstr "%s آدلؽ قوللانؽجؽیا جواب یاز"
+
+msgid "Log in to Reply"
+msgstr "جواب یازماق اۆچون گیریش ائدین"
+
+msgid "Log in to leave a Comment"
+msgstr "یوْروم یازماق اۆچون گیریش ائدین"
+
+msgid "Your comment is awaiting moderation."
+msgstr "یوْرومونوز یوْخلانماغؽ گؤزله‌ییر."
+
+msgid ""
+"Your comment is awaiting moderation. This is a preview; your comment will be visible after "
+"it has been approved."
+msgstr "یوْرومونوز یوْخلانماغؽ گؤزله‌ییر. بۇ اؤن‌گؤرونوشدور؛ یوْرومونوز تاییددن سوْنرا گؤرونه‌جک."
+
+msgid "No Comments"
+msgstr "یوْروم یوْخدور"
+
+msgid "1 Comment"
+msgstr "۱ یوْروم"
+
+#, python-format
+msgid "No Comments<span class=\"screen-reader-text\"> on %s</span>"
+msgstr "یوْروم یوْخدور<span class=\"screen-reader-text\"> — %s</span>"
+
+#, python-format
+msgid "1 Comment<span class=\"screen-reader-text\"> on %s</span>"
+msgstr "۱ یوْروم<span class=\"screen-reader-text\"> — %s</span>"
+
+#, python-format
+msgid "Comments Off<span class=\"screen-reader-text\"> on %s</span>"
+msgstr "یوْروملار باغلؽدؽر<span class=\"screen-reader-text\"> — %s</span>"
+
+msgid "%1$s Comment<span class=\"screen-reader-text\"> on %2$s</span>"
+msgid_plural "%1$s Comments<span class=\"screen-reader-text\"> on %2$s</span>"
+msgstr[0] "%1$s یوْروم<span class=\"screen-reader-text\"> — %2$s</span>"
+msgstr[1] "%1$s یوْروم<span class=\"screen-reader-text\"> — %2$s</span>"
+
+#, python-format
+msgid "%s Comment"
+msgid_plural "%s Comments"
+msgstr[0] "%s یوْروم"
+msgstr[1] "%s یوْروم"
+
+msgid "%1$s at %2$s"
+msgstr "%1$s، ساعات %2$s"
+
+msgid "Edit"
+msgstr "دۆزنله"
+
+msgid "Edit This"
+msgstr "بونو دۆزنله"
+
+msgid "Enter your password to view comments."
+msgstr "یوْروملارؽ گؤرمک اۆچون رمزینی یازؽن."
+
+msgid "Password:"
+msgstr "رمز:"
+
+msgid "Submit"
+msgstr "گؤندر"
+
+msgid "This content is password protected. To view it please enter your password below:"
+msgstr "بۇ یازؽ رمزله ساخْلانؽلؽر. گؤرمک اۆچون رمزی آشاغؽیا یازؽن:"
+
+msgid "Log in"
+msgstr "گیریش ائت"
+
+msgid "Log out"
+msgstr "چؽخ"
+
+msgid "Home"
+msgstr "آنا صفحه"
+
+msgid "Recent Posts"
+msgstr "سوْن یازؽلار"
+
+msgid "Recent Comments"
+msgstr "سوْن یوْروملار"
+
+msgid "Categories"
+msgstr "بؤلمه‌لر"
+
+msgid "Calendar"
+msgstr "تقویم"
+
+msgid "Tags"
+msgstr "نیشانلار"
+
+msgid "Sunday"
+msgstr "یکشنبه"
+
+msgid "Sun"
+msgstr "یکشنبه"
+
+msgctxt "Sunday initial"
+msgid "S"
+msgstr "ی"
+
+msgid "Monday"
+msgstr "دوشنبه"
+
+msgid "Mon"
+msgstr "دوشنبه"
+
+msgctxt "Monday initial"
+msgid "M"
+msgstr "د"
+
+msgid "Tuesday"
+msgstr "سه‌شنبه"
+
+msgid "Tue"
+msgstr "سه‌شنبه"
+
+msgctxt "Tuesday initial"
+msgid "T"
+msgstr "س"
+
+msgid "Wednesday"
+msgstr "چهارشنبه"
+
+msgid "Wed"
+msgstr "چهارشنبه"
+
+msgctxt "Wednesday initial"
+msgid "W"
+msgstr "چ"
+
+msgid "Thursday"
+msgstr "پنجشنبه"
+
+msgid "Thu"
+msgstr "پنجشنبه"
+
+msgctxt "Thursday initial"
+msgid "T"
+msgstr "پ"
+
+msgid "Friday"
+msgstr "جمعه"
+
+msgid "Fri"
+msgstr "جمعه"
+
+msgctxt "Friday initial"
+msgid "F"
+msgstr "ج"
+
+msgid "Saturday"
+msgstr "شنبه"
+
+msgid "Sat"
+msgstr "شنبه"
+
+msgctxt "Saturday initial"
+msgid "S"
+msgstr "ش"
+
+msgid "January"
+msgstr "ژانویه"
+
+msgctxt "genitive"
+msgid "January"
+msgstr "ژانویه"
+
+msgctxt "January abbreviation"
+msgid "Jan"
+msgstr "ژانویه"
+
+msgid "February"
+msgstr "فوریه"
+
+msgctxt "genitive"
+msgid "February"
+msgstr "فوریه"
+
+msgctxt "February abbreviation"
+msgid "Feb"
+msgstr "فوریه"
+
+msgid "March"
+msgstr "مارس"
+
+msgctxt "genitive"
+msgid "March"
+msgstr "مارس"
+
+msgctxt "March abbreviation"
+msgid "Mar"
+msgstr "مارس"
+
+msgid "April"
+msgstr "آوریل"
+
+msgctxt "genitive"
+msgid "April"
+msgstr "آوریل"
+
+msgctxt "April abbreviation"
+msgid "Apr"
+msgstr "آوریل"
+
+msgid "May"
+msgstr "مئی"
+
+msgctxt "genitive"
+msgid "May"
+msgstr "مئی"
+
+msgctxt "May abbreviation"
+msgid "May"
+msgstr "مئی"
+
+msgid "June"
+msgstr "ژوئن"
+
+msgctxt "genitive"
+msgid "June"
+msgstr "ژوئن"
+
+msgctxt "June abbreviation"
+msgid "Jun"
+msgstr "ژوئن"
+
+msgid "July"
+msgstr "ژوئیه"
+
+msgctxt "genitive"
+msgid "July"
+msgstr "ژوئیه"
+
+msgctxt "July abbreviation"
+msgid "Jul"
+msgstr "ژوئیه"
+
+msgid "August"
+msgstr "اوت"
+
+msgctxt "genitive"
+msgid "August"
+msgstr "اوت"
+
+msgctxt "August abbreviation"
+msgid "Aug"
+msgstr "اوت"
+
+msgid "September"
+msgstr "سپتامبر"
+
+msgctxt "genitive"
+msgid "September"
+msgstr "سپتامبر"
+
+msgctxt "September abbreviation"
+msgid "Sep"
+msgstr "سپتامبر"
+
+msgid "October"
+msgstr "اوْکتوبر"
+
+msgctxt "genitive"
+msgid "October"
+msgstr "اوْکتوبر"
+
+msgctxt "October abbreviation"
+msgid "Oct"
+msgstr "اوْکتوبر"
+
+msgid "November"
+msgstr "نوْوامبر"
+
+msgctxt "genitive"
+msgid "November"
+msgstr "نوْوامبر"
+
+msgctxt "November abbreviation"
+msgid "Nov"
+msgstr "نوْوامبر"
+
+msgid "December"
+msgstr "دسامبر"
+
+msgctxt "genitive"
+msgid "December"
+msgstr "دسامبر"
+
+msgctxt "December abbreviation"
+msgid "Dec"
+msgstr "دسامبر"
+
+msgctxt "text direction"
+msgid "ltr"
+msgstr "rtl"
+
+msgid ", "
+msgstr "، "

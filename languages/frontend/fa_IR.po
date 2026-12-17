@@ -1,0 +1,465 @@
+# Selected WordPress translations by WordPress.org translation contributors
+# (GPL-2.0-or-later).
+msgid ""
+msgstr ""
+"Project-Id-Version: WordPress front-end messages VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-17 00:00+0000\n"
+"PO-Revision-Date: 2026-12-17 00:00+0000\n"
+"Last-Translator: Theme contributors\n"
+"Language: fa_IR\n"
+"Language-Team: fa_IR <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+msgid "Archives"
+msgstr "بایگانی‌ها"
+
+msgctxt "category archive title prefix"
+msgid "Category:"
+msgstr "دسته:"
+
+msgctxt "tag archive title prefix"
+msgid "Tag:"
+msgstr "برچسب: "
+
+msgctxt "author archive title prefix"
+msgid "Author:"
+msgstr "نویسنده:"
+
+msgctxt "date archive title prefix"
+msgid "Year:"
+msgstr "سال:"
+
+msgctxt "date archive title prefix"
+msgid "Month:"
+msgstr "ماه:"
+
+msgctxt "date archive title prefix"
+msgid "Day:"
+msgstr "روز:"
+
+msgctxt "post type archive title prefix"
+msgid "Archives:"
+msgstr "بایگانی‌ها:"
+
+#, python-format
+msgid "Page %s"
+msgstr "برگه %s"
+
+msgid "Page not found"
+msgstr "برگه پیدا نشد"
+
+#, python-format
+msgid "Search Results for &#8220;%s&#8221;"
+msgstr "نتایج جست‌وجو برای &#8220;%s&#8221;"
+
+msgctxt "label"
+msgid "Search for:"
+msgstr "جستجو برای:"
+
+msgctxt "placeholder"
+msgid "Search &hellip;"
+msgstr "جستجو &hellip;"
+
+msgctxt "submit button"
+msgid "Search"
+msgstr "جستجو"
+
+msgid "Search"
+msgstr "جستجو"
+
+msgid "Pages:"
+msgstr "برگه‌ها:"
+
+msgid "Next page"
+msgstr "برگهٔ بعدی"
+
+msgid "Previous page"
+msgstr "برگهٔ قبلی"
+
+msgid "Next"
+msgstr "بعد"
+
+msgid "Next &raquo;"
+msgstr "بعدی &raquo;"
+
+msgid "&laquo; Previous"
+msgstr "&laquo; قبلی"
+
+msgid "Post navigation"
+msgstr "راهبری نوشته"
+
+msgid "Posts navigation"
+msgstr "راهبری نوشته‌ها"
+
+msgid "Comments navigation"
+msgstr "راهبری دیدگاه‌ها"
+
+msgid "Name"
+msgstr "نام"
+
+msgid "Email"
+msgstr "ایمیل"
+
+msgid "Website"
+msgstr "وب‌ سایت"
+
+msgid "Save my name, email, and website in this browser for the next time I comment."
+msgstr "ذخیره نام، ایمیل و وبسایت من در مرورگر برای زمانی که دوباره دیدگاهی می‌نویسم."
+
+msgctxt "noun"
+msgid "Comment"
+msgstr "دیدگاه"
+
+#, python-format
+msgid "You must be <a href=\"%s\">logged in</a> to post a comment."
+msgstr "برای نوشتن دیدگاه باید <a href=\"%s\">وارد بشوید</a>."
+
+msgid "Logged in as %1$s. <a href=\"%2$s\">Edit your profile</a>. <a href=\"%3$s\">Log out?</a>"
+msgstr ""
+"به عنوان %1$s وارد شده‌اید. <a href=\"%2$s\">نمایهٔ خود را ویرایش نمایید</a>. <a "
+"href=\"%3$s\">بیرون رفتن؟</a>"
+
+msgid "Your email address will not be published."
+msgstr "نشانی ایمیل شما منتشر نخواهد شد."
+
+#, python-format
+msgid "Required fields are marked %s"
+msgstr "بخش‌های موردنیاز علامت‌گذاری شده‌اند %s"
+
+msgid "Leave a Reply"
+msgstr "دیدگاهتان را بنویسید"
+
+#, python-format
+msgid "Leave a Reply to %s"
+msgstr "پاسخ دادن به %s"
+
+msgid "Cancel reply"
+msgstr "لغو پاسخ"
+
+msgid "Post Comment"
+msgstr "فرستادن دیدگاه"
+
+msgctxt "verb"
+msgid "Reply"
+msgstr "پاسخ"
+
+#, python-format
+msgid "Reply to %s"
+msgstr "پاسخ به %s"
+
+msgid "Log in to Reply"
+msgstr "برای پاسخ دادن وارد شوید"
+
+msgid "Log in to leave a Comment"
+msgstr "برای نوشتن دیدگاه باید وارد شوید"
+
+msgid "Your comment is awaiting moderation."
+msgstr "دیدگاه شما در انتظار بررسی است."
+
+msgid ""
+"Your comment is awaiting moderation. This is a preview; your comment will be visible after "
+"it has been approved."
+msgstr ""
+"دیدگاه شما منتظر بررسی است. این یک پیش‌نمایش است؛ دیدگاه شما بعد از تأیید قابل نمایش خواهد "
+"شد."
+
+msgid "No Comments"
+msgstr "بدون دیدگاه"
+
+msgid "1 Comment"
+msgstr "1 دیدگاه"
+
+#, python-format
+msgid "No Comments<span class=\"screen-reader-text\"> on %s</span>"
+msgstr "هیچ دیدگاهی <span class=\"screen-reader-text\"> برای %s</span> ثبت نشده"
+
+#, python-format
+msgid "1 Comment<span class=\"screen-reader-text\"> on %s</span>"
+msgstr "۱ دیدگاه <span class=\"screen-reader-text\">برای %s</span>"
+
+#, python-format
+msgid "Comments Off<span class=\"screen-reader-text\"> on %s</span>"
+msgstr "دیدگاه‌ها <span class=\"screen-reader-text\"> برای %s</span> بسته هستند"
+
+msgid "%1$s Comment<span class=\"screen-reader-text\"> on %2$s</span>"
+msgid_plural "%1$s Comments<span class=\"screen-reader-text\"> on %2$s</span>"
+msgstr[0] "%1$s دیدگاه <span class=\"screen-reader-text\">برای %2$s</span>"
+
+#, python-format
+msgid "%s Comment"
+msgid_plural "%s Comments"
+msgstr[0] "%s دیدگاه"
+
+msgid "%1$s at %2$s"
+msgstr "%1$s در %2$s"
+
+msgid "Edit"
+msgstr "ویرایش"
+
+msgid "Edit This"
+msgstr "ویرایش این"
+
+msgid "Enter your password to view comments."
+msgstr "برای نمایش یافتن دیدگاه‌ها رمز عبور را بنویسید."
+
+msgid "Password:"
+msgstr "رمز عبور:"
+
+msgid "Submit"
+msgstr "فرستادن"
+
+msgid "Log in"
+msgstr "ورود"
+
+msgid "Log out"
+msgstr "بیرون رفتن"
+
+msgid "Home"
+msgstr "خانه"
+
+msgid "Recent Posts"
+msgstr "نوشته‌های تازه"
+
+msgid "Recent Comments"
+msgstr "آخرین دیدگاه‌ها"
+
+msgid "Categories"
+msgstr "دسته‌ها"
+
+msgid "Calendar"
+msgstr "تقویم"
+
+msgid "Tags"
+msgstr "برچسب‌ها"
+
+msgid "Sunday"
+msgstr "یکشنبه"
+
+msgid "Monday"
+msgstr "دوشنبه"
+
+msgid "Tuesday"
+msgstr "سه‌شنبه"
+
+msgid "Wednesday"
+msgstr "چهارشنبه"
+
+msgid "Thursday"
+msgstr "پنج‌شنبه"
+
+msgid "Friday"
+msgstr "جمعه"
+
+msgid "Saturday"
+msgstr "شنبه"
+
+msgid "Sun"
+msgstr "ی"
+
+msgid "Mon"
+msgstr "د"
+
+msgid "Tue"
+msgstr "س"
+
+msgid "Wed"
+msgstr "چ"
+
+msgid "Thu"
+msgstr "پ"
+
+msgid "Fri"
+msgstr "ج"
+
+msgid "Sat"
+msgstr "ش"
+
+msgctxt "Sunday initial"
+msgid "S"
+msgstr "ی"
+
+msgctxt "Monday initial"
+msgid "M"
+msgstr "د"
+
+msgctxt "Tuesday initial"
+msgid "T"
+msgstr "س"
+
+msgctxt "Wednesday initial"
+msgid "W"
+msgstr "چ"
+
+msgctxt "Thursday initial"
+msgid "T"
+msgstr "پ"
+
+msgctxt "Friday initial"
+msgid "F"
+msgstr "ج"
+
+msgctxt "Saturday initial"
+msgid "S"
+msgstr "ش"
+
+msgid "January"
+msgstr "ژانویه"
+
+msgid "February"
+msgstr "فوریه"
+
+msgid "March"
+msgstr "مارس"
+
+msgid "April"
+msgstr "آوریل"
+
+msgid "May"
+msgstr "می"
+
+msgid "June"
+msgstr "ژوئن"
+
+msgid "July"
+msgstr "جولای"
+
+msgid "August"
+msgstr "آگوست"
+
+msgid "September"
+msgstr "سپتامبر"
+
+msgid "October"
+msgstr "اکتبر"
+
+msgid "November"
+msgstr "نوامبر"
+
+msgid "December"
+msgstr "دسامبر"
+
+msgctxt "genitive"
+msgid "January"
+msgstr "ژانویه"
+
+msgctxt "genitive"
+msgid "February"
+msgstr "فوریه"
+
+msgctxt "genitive"
+msgid "March"
+msgstr "مارس"
+
+msgctxt "genitive"
+msgid "April"
+msgstr "آوریل"
+
+msgctxt "genitive"
+msgid "May"
+msgstr "مه"
+
+msgctxt "genitive"
+msgid "June"
+msgstr "ژوئن"
+
+msgctxt "genitive"
+msgid "July"
+msgstr "جولای"
+
+msgctxt "genitive"
+msgid "August"
+msgstr "اوت"
+
+msgctxt "genitive"
+msgid "September"
+msgstr "سپتامبر"
+
+msgctxt "genitive"
+msgid "October"
+msgstr "اکتبر"
+
+msgctxt "genitive"
+msgid "November"
+msgstr "نوامبر"
+
+msgctxt "genitive"
+msgid "December"
+msgstr "دسامبر"
+
+msgctxt "January abbreviation"
+msgid "Jan"
+msgstr "ژانویه"
+
+msgctxt "February abbreviation"
+msgid "Feb"
+msgstr "فوریه"
+
+msgctxt "March abbreviation"
+msgid "Mar"
+msgstr "مارس"
+
+msgctxt "April abbreviation"
+msgid "Apr"
+msgstr "آوریل"
+
+msgctxt "May abbreviation"
+msgid "May"
+msgstr "مه"
+
+msgctxt "June abbreviation"
+msgid "Jun"
+msgstr "ژوئن"
+
+msgctxt "July abbreviation"
+msgid "Jul"
+msgstr "جولای"
+
+msgctxt "August abbreviation"
+msgid "Aug"
+msgstr "آگوست"
+
+msgctxt "September abbreviation"
+msgid "Sep"
+msgstr "سپتامبر"
+
+msgctxt "October abbreviation"
+msgid "Oct"
+msgstr "اکتبر"
+
+msgctxt "November abbreviation"
+msgid "Nov"
+msgstr "نوامبر"
+
+msgctxt "December abbreviation"
+msgid "Dec"
+msgstr "دسامبر"
+
+msgctxt "text direction"
+msgid "ltr"
+msgstr "rtl"
+
+msgid "number_format_decimal_point"
+msgstr ","
+
+msgid "number_format_thousands_sep"
+msgstr "number_format_thousands_sep"
+
+msgid ", "
+msgstr "، "
+
+msgid "am"
+msgstr "ق.ظ"
+
+msgid "pm"
+msgstr "ب.ظ"
+
+msgid "AM"
+msgstr "ق.ظ"
+
+msgid "PM"
+msgstr "ب.ظ"

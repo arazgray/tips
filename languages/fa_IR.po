@@ -2,17 +2,16 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Content-Transfer-Encoding: 8bit\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"MIME-Version: 1.0\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-17T06:37:07+00:00\n"
 "Project-Id-Version: Tips 2.0.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/tips\n"
-"X-Domain: tips\n"
-"X-Generator: WP-CLI 3.0.1\n"
+"POT-Creation-Date: 2026-12-17 00:00+0000\n"
+"PO-Revision-Date: 2026-12-17 00:00+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
 
 #. Theme Name of the theme
 #: style.css:2
@@ -30,8 +29,7 @@ msgid "The original Tips classic WordPress theme."
 msgstr ""
 
 #. Author of the theme
-#: style.css:4
-#: footer.php:10
+#: footer.php:10 style.css:4
 msgid "Araz Gray"
 msgstr "آراز گری"
 
@@ -40,15 +38,11 @@ msgstr "آراز گری"
 msgid "https://arazgray.com/"
 msgstr ""
 
-#: 404.php:4
-#: index.php:29
-#: single.php:31
+#: 404.php:4 index.php:29 single.php:31
 msgid "404 — Page not found."
 msgstr "خطای 404 - چیزی پیدا نشد."
 
-#: 404.php:4
-#: index.php:29
-#: single.php:31
+#: 404.php:4 index.php:29 single.php:31
 msgid "The page may be gone or the link may be wrong."
 msgstr "اونطوری نگا نکن بابا، یا پاک شده یا لینکی که باهاش اومدی مورد داره."
 
@@ -58,7 +52,7 @@ msgstr "دیدگاه شما"
 
 #. translators: %s: Current year.
 #: footer.php:8
-#, php-format
+#, php-format, python-format
 msgid "Copyright © %s. All rights reserved."
 msgstr "کپی‌رایت © %s — تمامی حقوق محفوظ است."
 
@@ -70,22 +64,15 @@ msgstr "طراحی:"
 msgid "Footer"
 msgstr "پابرگ"
 
-#: header.php:15
-#: header.php:16
+#: header.php:15 header.php:16
 msgid "Email newsletter"
 msgstr "خبرنامه ایمیلی"
 
-#: header.php:20
-#: index.php:9
-#: search.php:9
-#: single.php:9
+#: header.php:20 index.php:9 search.php:9 single.php:9
 msgid "Facebook"
 msgstr "فیسبوک"
 
-#: header.php:21
-#: index.php:10
-#: search.php:10
-#: single.php:10
+#: header.php:21 index.php:10 search.php:10 single.php:10
 msgid "X"
 msgstr "ایکس"
 
@@ -101,32 +88,52 @@ msgstr "رابط کاربری"
 msgid "Search for a keyword"
 msgstr "کلیدواژه مورد نظر را جستجو کنید"
 
-#: header.php:39
-#: header.php:40
+#: header.php:39 header.php:40
 msgid "Search"
 msgstr "جستجو"
 
-#: index.php:11
-#: search.php:11
-#: single.php:11
+#: index.php:11 search.php:11 single.php:11
 msgid "Email"
 msgstr "ایمیل"
 
-#: index.php:15
-#: search.php:15
+#: index.php:15 search.php:15
 msgid "Continue reading"
 msgstr "ادامه مطلب"
 
-#: index.php:24
-#: single.php:26
+#: index.php:24 single.php:26
 msgid "Newer posts"
 msgstr "نوشته‌های جدیدتر"
 
-#: index.php:25
-#: single.php:27
+#: index.php:25 single.php:27
 msgid "Older posts"
 msgstr "نوشته‌های قدیمی‌تر"
 
 #: search.php:25
 msgid "Nothing found. Try searching for something else."
 msgstr "چیزی پیدا نشد. عبارت دیگری را جست‌وجو کنید."
+
+#: functions/theme-language.php:35
+msgid "Select a valid theme language."
+msgstr "زبان معتبری برای پوسته انتخاب کنید."
+
+#: functions/theme-language.php:43
+msgid "Theme Settings"
+msgstr "تنظیمات پوسته"
+
+#: functions/theme-language.php:81
+msgid "Theme Language"
+msgstr "زبان پوسته"
+
+#: functions/theme-language.php:84
+msgid "Use WordPress Site Language"
+msgstr "استفاده از زبان سایت وردپرس"
+
+#: functions/theme-language.php:89
+msgid ""
+"Changes the public theme interface and text direction. The dashboard and your content are "
+"not changed."
+msgstr "زبان و جهت نوشتار نمای عمومی پوسته را تغییر می‌دهد. پیشخوان و محتوای شما تغییر نمی‌کنند."
+
+#: header.php:32
+msgid "CSS Tips"
+msgstr "نکات کاربردی در طراحی"

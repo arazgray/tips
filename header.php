@@ -28,8 +28,8 @@
     <div class="jumbotron">
       <div class="container" id="header">
         <h1><?php
-            if ( is_rtl() ) {
-                echo esc_html( get_bloginfo( 'name' ) === 'CSS Tips' ? 'نکات کاربردی در طراحی' : get_bloginfo( 'name' ) );
+            if ( 'CSS Tips' === get_bloginfo( 'name' ) ) {
+                esc_html_e( 'CSS Tips', 'tips' );
             } else {
                 bloginfo( 'name' );
             }
